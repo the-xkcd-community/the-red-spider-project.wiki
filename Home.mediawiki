@@ -12,4 +12,4 @@ As you can see the wiki is under construction. You are free to help out. Here's 
 
 Progress:
 
-* [List of ideas that were suggested in the xkcd forums thread](https://github.com/the-xkcd-community/the-red-spider-project/wiki/List-of-free-ideas)
+* [[List of free ideas|List of ideas that were suggested in the xkcd forums thread]]
