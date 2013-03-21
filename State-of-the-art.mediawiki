@@ -1,0 +1,98 @@
+This page outlines the current state of the Red Spider Project.
+
+''Last update: 20. March 2013''
+
+= Things that are not programs =
+
+* So far, 12 people have actively contributed in one way or another. 3 people are currently active.
+* We have three vector logo candidates and three ASCII art mascot candidates.
+* We have a [http://dft.ba/-rsh home page].
+* We have an [https://en.wikipedia.org/wiki/Irc IRC channel] (chatroom): #redspider at irc.foonetic.net.
+
+= Usable programs =
+
+As of yet five programs are directly available for use when you download or checkout the master [[Branching|branch]] (which is the default):
+
+== setup.py ==
+
+''Main article: [[setup.py]]''
+
+''For an installation guide, see [[Getting started]].''
+
+This is the installation script, which creates a few additional folders within the [[RED_SPIDER_ROOT|project root]], copies some files and makes some additions to the user configuration. These steps enable the operation of rsshell (see below). Together, setup.py and rsshell make up most of the infrastructure of the project.
+
+Currently setup.py can only "install" Python scripts because there hasn't been a need yet for installing other languages. Big changes are planned which should make the installation procedure a lot more general (see section "Plans" below).
+
+== rsshell ==
+
+''Main article: [[rsshell]]''
+
+Initially known as "the first command", this [https://en.wikipedia.org/wiki/Command-line_interface shell] wrapper creates a suitable [https://en.wikipedia.org/wiki/Environment_(computing) environment] for other Red Spider software to operate in. Inside rsshell you can run any installed Red Spider command by just typing its name. The environment that rsshell creates ensures that the programs can find all their stuff even if your [https://en.wikipedia.org/wiki/Working_directory working directory] happens to be at the other end of the filesystem.
+
+rsshell itself can always be run regardless of your working directory, thanks to setup.py. '''Note''' however that on Windows, you currently have to invoke it as "rsshell'''.py'''". This is a cosmetic issue that will be fixed soon.
+
+== xkcd-fetch ==
+
+As the name suggests, this command fetches [http://xkcd.com xkcd] comics with their metadata from the web and caches them on your hard drive. It can also print the metadata for a given comic in your [https://en.wikipedia.org/wiki/Terminal_emulator terminal]. Note that the program will wait for input (and may hence seem to run forever if you don't enter anything) unless you pass the -n flag. Run "xkcd-fetch -h" for a short manual.
+
+== xkcd-search ==
+
+This command uses the cache from xkcd-fetch to search for xkcd comics that match a given regular expression (it does not download new data). The numbers of the comics that match the search expression are printed on [https://en.wikipedia.org/wiki/Stdout#Standard_output_.28stdout.29 stdout].
+
+== json-parse ==
+
+This appears to be a tool for quickly inspecting a [https://en.wikipedia.org/wiki/JSON JSON] file from the command line without needing to open the file. Unfortunately it's undocumented.
+
+
+= Work in progress =
+
+The following commands were pushed to GitHub but haven't been [[Branching|merged]] into master yet:
+
+== advshell ==
+An adventure shell, letting you explore the file system as if you were playing a [https://en.wikipedia.org/wiki/Text_adventure text adventure]. <br />
+Branch: [https://github.com/zed0/the-red-spider-project/tree/advbrowser zed0/advbrowser].
+
+== advbrowser ==
+Also an adventure game, but browsing the web instead. <br />
+Branch: [https://github.com/zed0/the-red-spider-project/tree/advbrowser zed0/advbrowser].
+
+== level_up ==
+Calculates your RPG-style "level" in a programming language based on the number of lines of code you've written. <br />
+You can help by running the test suite: see [https://github.com/the-xkcd-community/the-red-spider-project/issues/14 issue 14]. <br />
+Branch: [https://github.com/ahammel/hacking-project/tree/master ahammel/master].
+
+== rtext ==
+A [https://en.wikipedia.org/wiki/Markov_chain Markov chain] random text generator. <br />
+Branch: [https://github.com/ovvy/the-red-spider-project/tree/rtext ovvy/rtext].
+
+== rascii ==
+An [https://en.wikipedia.org/wiki/ASCII_art ASCII art] generator that takes a random image from a given directory. <br />
+Branch: [https://github.com/ovvy/the-red-spider-project/tree/rascii ovvy/rascii].
+
+== xkcd-windows-wallpaper ==
+Changes the [https://en.wikipedia.org/wiki/Computer_wallpaper wallpaper] to an xkcd comic of your choosing under Windows.
+
+The first challenge is to add instructions so that other people can build the application using just the source from GitHub. The next challenge is to have it automatically installed by [[setup.py]] (only on Windows). In addition it would be nice if the app could rely on the database of xkcd-fetch (see above). The final challenge is to make it work on Mac OS X and Linux as well.
+
+Branch: [https://github.com/BRNMan/the-red-spider-project/tree/master BRNMan/master].
+
+== spider-life ==
+The "Game of Spiders", a [https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life Conway's Game of Life] clone that offers two species (colors) instead of one and that lets you pick from several universe [https://en.wikipedia.org/wiki/Topology topologies]. <br />
+Pushed recently, it currently only works under Windows. <br />
+Branch: [https://github.com/xen-0/the-red-spider-project/tree/game-of-spiders xen-0/game-of-spiders].
+
+
+= Plans =
+
+Several participants have expressed intentions to work on various aspects of the project. The list below is not meant to be exhaustive.
+
+* Develop a proper build system based on [https://en.wikipedia.org/wiki/CMake CMake], in order to use it as a backend for [[setup.py]]. (jgonggrijp, help appreciated)
+* Make setup.py create configuration files for use with [[rsshell]]. This should add a lot of flexibility and open up new possibilities. (jgonggrijp)
+* Overhaul xkcd-fetch to make it more consistent. (FireRogue)
+* Create an overarching RPG that combines existing games such as advshell and level_up. (FireRogue, help appreciated)
+
+
+= See also =
+
+* [[Getting involved]]
+* [[Project directory overview]]
