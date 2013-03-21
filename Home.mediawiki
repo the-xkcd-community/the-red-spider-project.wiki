@@ -3,7 +3,6 @@ Welcome to the the-red-spider-project wiki!
 As you can see the wiki is under construction. You are free to help out. Here's an incomplete unordered list of topics that need to be covered:
 
 * Explanation of the directories and their functions.
-* List of programs that already made it to GitHub, with brief description of purpose and status.
 * Overview of the available communication channels, and which one to use on which occasion.
 * How to get started (installation, trying stuff like `xkcd-fetch`, etcetera).
 * How to get involved (issues, contributing new programs, list of ideas, etcetera).
@@ -13,3 +12,4 @@ As you can see the wiki is under construction. You are free to help out. Here's 
 Progress:
 
 * [[List of free ideas|List of ideas that were suggested in the xkcd forums thread]]
+* [[State of the art]]
