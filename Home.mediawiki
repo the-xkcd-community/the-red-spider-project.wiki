@@ -1,15 +1,30 @@
-Welcome to the the-red-spider-project wiki!
+Welcome to the Red Spider Project wiki.
 
-As you can see the wiki is under construction. You are free to help out. Here's an incomplete unordered list of topics that need to be covered:
+''You can help expanding the wiki. See [[Editing this wiki]].''
 
-* Explanation of the directories and their functions.
-* Overview of the available communication channels, and which one to use on which occasion.
-* How to get started (installation, trying stuff like `xkcd-fetch`, etcetera).
-* How to get involved (issues, contributing new programs, list of ideas, etcetera).
-* Project mechanics (how stuff is organised around `rsshell` and the environment variables).
-* Workflow (forking, branching, copyright statement, editing, pushing, testing, etcetera).
+Primers:
 
-Progress:
-
-* [[List of free ideas|List of ideas that were suggested in the xkcd forums thread]]
+* [[Getting started]]
+* [[Getting involved]]
 * [[State of the art]]
+* [[Communication channels]]
+* [[List of free ideas]]
+
+Guidelines:
+
+* [[General GitHub workflow]]
+* [[Branching]]
+* [[Issues and milestones]]
+* [[Testing]]
+
+Structure of the project and inner mechanics:
+
+* [[setup.py]]
+* [[rsshell]]
+* [[RED_SPIDER_ROOT]]
+* [[Project directory overview]]
+
+Other:
+
+* [[Questions and Answers]]
+* [https://github.com/the-xkcd-community/the-red-spider-project/wiki/_pages Alphabetical list of all pages]
