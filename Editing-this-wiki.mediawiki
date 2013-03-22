@@ -1,0 +1,26 @@
+You are currently witnessing the birth of the Red Spider Project wiki. Here's how you can help out.
+
+=== Click on red links on the wiki homepage ===
+
+These are the pages that we're missing most. Clicking it will bring you straight to a form for creating the page.
+
+[[Home|wiki homepage]]
+
+=== Use edit mode "MediaWiki" ===
+
+In the topright corner of the editing form you find a drop-down menu that lets you pick an edit mode. The default is (GitHub-flavored) Markdown. MediaWiki is however more convenient; check out how within-wiki links are created in both syntaxes.
+
+Markdown:
+ [Home](https://github.com/the-xkcd-community/the-red-spider-project/wiki)
+
+MediaWiki (without the space between the brackets):
+ [ [Home]]
+
+
+You can find a reference of the MediaWiki syntax [http://meta.wikimedia.org/wiki/Help:Wikitext_examples here].
+
+=== Don't be afraid ===
+
+Writing a very short page in which you get some facts right and some facts wrong is better than not writing a page at all. Others can always improve on what you did.
+
+Speaking of which: if you see a page that is incomplete, please don't be shy and edit it!
