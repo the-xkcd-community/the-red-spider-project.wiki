@@ -19,10 +19,10 @@ Guidelines:
 
 Structure of the project and inner mechanics:
 
-* [[setup.py]]
-* [[rsshell]]
-* [[RED_SPIDER_ROOT]]
 * [[Project directory overview]]
+* [[RED_SPIDER_ROOT]]
+* [[rsshell]]
+* [[setup.py]]
 
 Other:
 
