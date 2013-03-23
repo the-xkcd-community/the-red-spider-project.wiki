@@ -1,0 +1,47 @@
+= Prerequisites =
+
+You need to have a very basic understanding of your [https://en.wikipedia.org/wiki/Terminal_emulator terminal emulator] (command prompt in Windows). If don't have that yet, it is recommended that you look for a quick tutorial on the internet before proceeding. Most essential is that you know how to navigate around your filesystem.
+
+In addition to some basic terminal skills, you need to have [http://python.org/download/ Python 2.7] installed.
+
+= Obtaining a copy of the project =
+
+There are two ways of obtaining the project. The first is recommended, but it requires you to install [http://git-scm.com/ Git]. The second option only requires a zip archive extracting program, but it rules out the future possibility to [[Getting involved|contribute]] to the project.
+
+== Option 1: Fork and clone the repository to your computer ==
+
+If you haven't done so before, [http://gitimmersion.com/index.html install and learn to use Git] (you can skip the tutorials if you're not planning to contribute yet). After that you can just [https://help.github.com/articles/fork-a-repo fork and clone]. It is recommended that you clone the repository somewhere in your home directory so you don't need to mess with permissions.
+
+== Option 2: download and extract the zip archive ==
+
+[https://github.com/the-xkcd-community/the-red-spider-project/archive/master.zip Direct download]. Extract it somewhere in your home directory. If you don't have zip extractor yet, [http://www.7-zip.org/ 7zip] is a good choice for Windows.
+
+= Running the installer =
+
+<code>cd</code> into the root directory of your copy of the Red Spider Project and run
+
+ ./setup.py
+
+(without the <code>./</code> on Windows). The installation program will explain itself. Literally!
+
+'''NOTE''': After running the installer you might or might not be able to run [[rsshell]] yet; if not, try whether it works in a new terminal window, or log off from your computer and log back in.
+
+= Trying out the software =
+
+When using the Red Spider Project software you always start by running rsshell (rsshell'''.py''' on Windows; please bear with us until we fix that cosmetic inconvenience). It's like your portal to the Red Spider world. Once you're in that world you can run the other commands that were installed (at present there are only three such commands but [[State of the art|more is on the way]]). For example you could try this:
+
+ xkcd-fetch -r
+
+It spits out the metadata of a random xkcd comic to you, possibly after downloading it first. You might be more interested in the image; it's saved in <code>$RED_SPIDER_ROOT/work/xkcd-fetch</code> (Windows: <code>%RED_SPIDER_ROOT%\work\xkcd-fetch</code>).
+
+You can see what commands are available by listing the contents of <code>$RED_SPIDER_ROOT/bin</code>. xkcd-fetch and xkcd-search provide a quick help if you run them with the <code>-h</code> option.
+
+To go back to the normal world (i.e. stop rsshell), run <code>exit</code>.
+
+= Get help and let us know what you think =
+
+If can't get things to work, ask for help on the [http://dft.ba/-rst xkcd forums thread] or on our IRC channel: #redspider at irc.foonetic.net. Those are also the places for giving general feedback. If you come across a bug while using the software or if you have a feature request, please use the [http://dft.ba/-rsis issue tracker].
+
+= See also =
+
+* [[Getting involved]]
