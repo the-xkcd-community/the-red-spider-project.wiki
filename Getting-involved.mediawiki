@@ -1,0 +1,52 @@
+This page is a strict sequel to [[Getting started]]. If you plan to contribute anything that goes into the repository (code, artwork, documentation) you have to take the [[Getting started#option-1-fork-and-clone-the-repository-to-your-computer|Option 1: fork on GitHub]] path. It's also strongly recommended that you [https://help.github.com/articles/watching-repositories watch] the repository so you'll get notified of new issues.
+
+If you don't have a gut feeling yet for what this project is about, you might want to check out [[our philosophy]], [http://dft.ba/-rsh the homepage] or the first few and last few posts of [http://dft.ba/-rst the forum thread].
+
+Each of the sections below describes a way to get involved. The list isn't necessarily complete; if you find another way to get involved, please go ahead!
+
+= Chat =
+
+Simply by keeping the subject alive and sharing your enthousiasm, you can help to give the project additional momentum. There are two ways to be visibly present (apart from pushing something to the repository):
+
+# Subscribe to http://forums.xkcd.com and join [http://dft.ba/-rst our thread].
+# Join #redspider at irc.foonetic.net. Preferably log into the channel whenever your computer is on.
+
+= Report bugs or request features =
+
+While using the software you may think of ways to make things better. Please let us know by filing an issue at the [http://dft.ba/-rsis issue tracker]. Always be as specific, as detailed and as complete as you can. See also [[Issues and milestones]].
+
+= Respond to issues =
+
+Depending on the issue you might be able to help, for example by answering a question, by fixing a bug or by testing something as requested. See also [[Issues and milestones]].
+
+= Pick an idea from the list =
+
+We have a [[list of free ideas]]. You can try to implement one and push it to your fork. Before you start, check out our [[general GitHub workflow]] guidelines.
+
+= Add ideas to the list =
+
+Your ideas may inspire other participants even if you don't want to execute them yourself! See [[Communication channels]].
+
+= Execute your own idea =
+
+Just branch from master, add your code and push to your fork (see [[General GitHub workflow]]).
+
+''If'' you're contributing code that your wrote previously and ''if'' that code wasn't written with platform-neutrality in mind, or ''if'' the contribution you're planning to make is very big, it's recommended that you post your intentions to the [http://dft.ba/-rst forum thread] first. That way the others can help you make a plan.
+
+Of course, posting about your plans is always a good idea! See [[Communication channels]].
+
+Small contributions work best in practice. If you want to create something entirely new that is big, try to cut it into pieces first.
+
+= Collaborate =
+
+Meaning "two or more people working on the same branch in different forks of the repository during overlapping periods of time". See [[General GitHub workflow#Collaboration]]. Consult [http://help.github.com/ GitHub Help] for more information.
+
+= Pick up where somebody else left =
+
+Somebody pushed a branch with a half-finished program to their fork... a year ago. That's frustrating for everyone involved, including the author. So if the author doesn't disagree, everone will be grateful if you finish the job. See [[General GitHub workflow]] and the [http://dft.ba/-rsnw network graph].
+
+= Set a milestone =
+
+If you're working towards a concrete goal and you envision multiple concrete steps that need to be taken in order to reach that goal and a progress bar would seem appropriate, that calls for a milestone. This might for example be the case when you work on a relatively big plan. See [[Issues and milestones]].
+
+Warning: a big plan without all such concreteness can be very hard and take very long to complete. Try to do such things one piece at a time.
