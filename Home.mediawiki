@@ -26,5 +26,6 @@ Structure of the project and inner mechanics:
 
 Other:
 
+* [[Our philosophy]]
 * [[Questions and Answers]]
 * [https://github.com/the-xkcd-community/the-red-spider-project/wiki/_pages Alphabetical list of all pages]
