@@ -1,4 +1,4 @@
-This page is a strict sequel to [[Getting started]]. If you plan to contribute anything that goes into the repository (code, artwork, documentation) you have to take the [[Getting started#option-1-fork-and-clone-the-repository-to-your-computer|Option 1: fork on GitHub]] path. It's also strongly recommended that you [https://help.github.com/articles/watching-repositories watch] the repository so you'll get notified of new issues.
+This page is a strict sequel to [[Getting started]]. If you plan to contribute anything that goes into the repository (code, artwork, documentation) you have to take the [[Getting started#option-1-fork-and-clone-the-repository|Option 1: fork and clone]] path. It's also strongly recommended that you [https://help.github.com/articles/watching-repositories watch] the repository so you'll get notified of new issues.
 
 If you don't have a gut feeling yet for what this project is about, you might want to check out [[our philosophy]], [http://dft.ba/-rsh the homepage] or the first few and last few posts of [http://dft.ba/-rst the forum thread].
 
