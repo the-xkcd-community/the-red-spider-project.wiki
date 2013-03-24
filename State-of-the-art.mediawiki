@@ -1,6 +1,6 @@
 This page outlines the current state of the Red Spider Project.
 
-''Last update: 20. March 2013''
+''Last update: 24. March 2013''
 
 = Things that are not programs =
 
@@ -11,7 +11,7 @@ This page outlines the current state of the Red Spider Project.
 
 = Usable programs =
 
-As of yet five programs are directly available for use when you download or checkout the master [[Branching|branch]] (which is the default):
+As of yet five programs are directly available for use when you [[getting started|get started]]:
 
 == setup.py ==
 
@@ -33,7 +33,7 @@ rsshell itself can always be run regardless of your working directory, thanks to
 
 == xkcd-fetch ==
 
-As the name suggests, this command fetches [http://xkcd.com xkcd] comics with their metadata from the web and caches them on your hard drive. It can also print the metadata for a given comic in your [https://en.wikipedia.org/wiki/Terminal_emulator terminal]. Note that the program will wait for input (and may hence seem to run forever if you don't enter anything) unless you pass the -n flag. Run "xkcd-fetch -h" for a short manual.
+As the name suggests, this command fetches [http://xkcd.com xkcd] comics with their metadata from the web and caches them on your hard drive. It can also print the metadata for a given comic in your [https://en.wikipedia.org/wiki/Terminal_emulator terminal]. Note that the program will wait for input (and may hence seem to run forever if you don't enter anything) unless you pass the -n flag. Run <code>xkcd-fetch -h</code> for a short manual.
 
 == xkcd-search ==
 
@@ -50,6 +50,7 @@ The following commands were pushed to GitHub but haven't been [[Branching|merged
 
 == advshell ==
 An adventure shell, letting you explore the file system as if you were playing a [https://en.wikipedia.org/wiki/Text_adventure text adventure]. <br />
+This program is waiting to be taken over. <br />
 Branch: [https://github.com/zed0/the-red-spider-project/tree/advbrowser zed0/advbrowser].
 
 == advbrowser ==
@@ -58,7 +59,7 @@ Branch: [https://github.com/zed0/the-red-spider-project/tree/advbrowser zed0/adv
 
 == level_up ==
 Calculates your RPG-style "level" in a programming language based on the number of lines of code you've written. <br />
-You can help by running the test suite: see [https://github.com/the-xkcd-community/the-red-spider-project/issues/14 issue 14]. <br />
+You can help by running the test suite: see [https://github.com/the-xkcd-community/the-red-spider-project/issues/14 issue 14] and [http://forums.xkcd.com/viewtopic.php?p=3300033#p3300033 this forum post]. <br />
 Branch: [https://github.com/ahammel/hacking-project/tree/master ahammel/master].
 
 == rtext ==
@@ -77,7 +78,7 @@ The first challenge is to add instructions so that other people can build the ap
 Branch: [https://github.com/BRNMan/the-red-spider-project/tree/master BRNMan/master].
 
 == spider-life ==
-The "Game of Spiders", a [https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life Conway's Game of Life] clone that offers two species (colors) instead of one and that lets you pick from several universe [https://en.wikipedia.org/wiki/Topology topologies]. <br />
+The "Game of Spiders", a [https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life Conway's Game of Life] clone that offers two species (colors) instead of one and that lets you pick from several universe [https://en.wikipedia.org/wiki/Topology topologies]. See [http://forums.xkcd.com/viewtopic.php?p=3288479#p3288479 this post] and [http://forums.xkcd.com/viewtopic.php?p=3290434#p3290434 this post] for more information. <br />
 Pushed recently, it currently only works under Windows. <br />
 Branch: [https://github.com/xen-0/the-red-spider-project/tree/game-of-spiders xen-0/game-of-spiders].
 
