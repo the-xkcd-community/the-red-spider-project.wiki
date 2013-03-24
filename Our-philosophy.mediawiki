@@ -28,3 +28,7 @@ Some comments.
 * "Terminal only" certainly isn't a requirement, as long as you remember that it ''is'' easier to make platform-neutral. Platform-neutrality in itself should be considered a soft requirement.
 * "Exit statuses, pipes and file redirection" (a.k.a. plumbing) isn't actually that unixy, most operating systems including Windows do it.
 * Apart from programming languages and ideas, we're also open to people. Anyone is welcome.
+
+=== See also ===
+
+* [[Questions and Answers]]
