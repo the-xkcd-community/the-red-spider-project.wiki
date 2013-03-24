@@ -1,0 +1,83 @@
+= Can I join? =
+
+Yes, please join us! We need you!
+
+= Where can I start? =
+
+See [[Getting started]] and [[Getting involved]].
+
+= I'm not very skilled in programming yet, does that matter? =
+
+No. You'll learn along the way.
+
+= I can't program at all! What do I do? =
+
+Don't worry! First of all note that you can [[Getting involved|get involved]] without programming. Secondly, if it's your kind of thing you can probably learn to program fairly quickly. Consider [https://en.wikipedia.org/wiki/Logo_(programming_language) Logo], look up tutorials for any language of your choosing on the web, or subscribe to the [http://forums.xkcd.com xkcd forums] and let the community guide you!
+
+= I'd like to contribute something that I wrote before. How? =
+
+Read [[Getting involved]] and follow the instructions. If your program has few source files, add them to <code>$RED_SPIDER_ROOT/src</code> and push the changes to your fork. If there are many source files, put them in their own subdirectory. If you need help integrating your stuff with the rest of the project, post an [http://dft.ba/-rsis issue]. See also [[Issues and milestones]].
+
+= What if I want to contribute a shell script? =
+
+You have at least four options to make it sufficiently platform-neutral.
+
+# Implement the script both in bash (for unixy systems) and cmd (for Windows). Of course you don't have to stop there, you can implement it in as many shell languages as you want. Let the [[setup.py|install script]] decide which to install based on the platform.
+# Implement the script in bash 1.14.2. There's a [http://win-bash.sourceforge.net/ standalone executable] of that version for Windows. There's also an [http://www.steve.org.uk/Software/bash/ unmaintained standalone executable of bash 2.03 for Windows]. Be aware that you can't use most of the POSIX commands on Windows.
+# Implement the script in bash 3.1. That version of bash is included in MSysGit (for Windows). The advantage is that you can work with a fairly up-to-date bash version, the disadvantage is that you force users into installing MSys even if they don't want to contribute to the project.
+# Implement the script in a platform-neutral scripting language instead. Historically in the Red Spider Project, Python has been the language of choice for this purpose, but you could just as well pick Lua, Ruby, PHP, Perl, Scala, Io, Javascript, Tcl...
+
+Whatever solution you choose, make sure that you update the <code>$RED_SPIDER_ROOT/Platforms.md</code> if applicable.
+
+= Can I contribute in a commercial language like MATLAB or Mathematica? =
+
+Please don't do that. You might have gotten the software for free if you're enrolled in an academic software licensing program, but others aren't as lucky as you are. This is expensive software.
+
+If you already wrote something in an expensive language and you still want to share it, try to find a free language that mimics most or all of the behaviour of your expensive language. For example, most MATLAB code works in [https://www.gnu.org/software/octave/ Octave] with few modifications.
+
+= Can I contribute something that is based on .NET? =
+
+.NET is available for free and it's mostly portable to other platforms with [http://www.mono-project.com/Main_Page Mono], so yes. Some things to pay attention to:
+
+* Not all .NET languages are equally portable with Mono. In particular you should probably forget about PowerShell. There's a [http://www.mono-project.com/Languages list of supported languages].
+* If you're used to .NET you're probably also used to the Windows API. The latter is not portable so you may want to look for equivalent APIs on unixy platforms.
+
+= What if I want to use a third-party library or framework? =
+
+If the API is available free of charge it should be OK, but please try to keep external dependencies that are not (included with) programming languages to a minimum. This is a toy project meant to be lightweight and accessible, not a production environment. As this is about the fun of programming, not about getting work done economically, reinventing the wheel can be the method of choice especially if the behaviour you need is easy to implement.
+
+If the library you want to use is just a single file, the library is fairly stable and the license permits it, you can also just copy it into the repository.
+
+= I wrote this program. Should I attribute the copyright to myself? =
+
+Yes, of course! Who else? Check [[Minimal requirements]].
+
+= Should I add my name to Authors.txt? =
+
+If you edited a file that was originally created by someone else, and you decided not to add your name to the copyright notice because you didn't deem your changes important enough, then yes, you should.
+
+If you edited a file that naturally doesn't come with a copyright notice (e.g. Readme.md or an ASCII art file) that's also a reason to add yourself to Authors.txt.
+
+= Under what (module|namespace|package|.*) should I put my code? =
+
+We don't have any common (module|namespace|package). Make your code global if you want or put it anywhere you like. If it comforts you, consider the Red Spider Project itself to be the package.
+
+= I have this problem with my program. Can you help me? =
+
+No guarantees, but we definitely want to try! Check out the [[communication channels]].
+
+= The forum thread or the IRC channel seems to be silent. Should I worry? =
+
+Yes and no.
+
+No, because you're in the right place, the discussion didn't move elsewhere. It's probably quiet because the participants are busy doing other things. You can assume that things will get more active again when people find the time. In the meanwhile, nothing stops you from [[getting involved]].
+
+Yes, because it's kind of worrying if a project goes dormant for too long. You can help turn the tide! Just post a message to the [http://dft.ba/-rst forum thread] or start lurking in #redspider at irc.foonetic.net. The more people, the better.
+
+= How did this start? =
+
+Like anything, with an idea and people that were motivated to do it.
+
+= Who's boss? =
+
+'''You''' decide what you do, when and how. Apart from that the project is basically subject to anarchy. At present only four people have the power to grant [[Workflow#pull-request|pull requests]], but rest assured that they'll never let their personal interests stand in the way of those of the project. Check [[Minimal requirements]] and [[Our philosophy]].
