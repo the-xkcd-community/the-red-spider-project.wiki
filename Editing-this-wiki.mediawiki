@@ -1,26 +1,34 @@
-You are currently witnessing the birth of the Red Spider Project wiki. Here's how you can help out.
+The Red Spider Project wiki is still very young. Here's how you can help out.
 
-=== Click on red links on the wiki homepage ===
+= Click on red links =
 
-These are the pages that we're missing most. Clicking it will bring you straight to a form for creating the page.
+This will bring you straight to a form for creating the missing page.
 
-[[Home|wiki homepage]]
+= Use edit mode "MediaWiki" =
 
-=== Use edit mode "MediaWiki" ===
-
-In the topright corner of the editing form you find a drop-down menu that lets you pick an edit mode. The default is (GitHub-flavored) Markdown. MediaWiki is however more convenient; check out how within-wiki links are created in both syntaxes.
+In the topright corner of the editing form you find a drop-down menu that lets you pick an edit mode. The default is (GitHub-flavored) Markdown. MediaWiki is however more convenient; see below how within-wiki links are created in both syntaxes.
 
 Markdown:
+
  [Home](https://github.com/the-xkcd-community/the-red-spider-project/wiki)
 
 MediaWiki (without the space between the brackets):
- [ [Home]]
 
+ [ [Home]]
 
 You can find a reference of the MediaWiki syntax [http://meta.wikimedia.org/wiki/Help:Wikitext_examples here].
 
-=== Don't be afraid ===
+= Content and cross-linking =
+
+It doesn't really matter how you do it, the only thing of importance is that wiki pages answer relevant questions that people are likely to ask. Being clear and concise is more important than being complete or detailed. It's probably good to create many links to related information. A "See also" section can be a nice touch on some pages.
+
+= Don't be afraid =
 
 Writing a very short page in which you get some facts right and some facts wrong is better than not writing a page at all. Others can always improve on what you did.
 
-Speaking of which: if you see a page that is incomplete, please don't be shy and edit it!
+Speaking of which: if you see a way in which a page could be improved, please don't be shy and [[communication channels|let us know]] or do it yourself!
+
+= Sources that you can use =
+
+* The [http://dft.ba/-rst forum thread] holds a lot of information, but you need to collect and organise it all by yourself.
+* Your own experience with the project.
