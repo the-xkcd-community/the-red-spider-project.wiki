@@ -15,13 +15,13 @@ Simply by keeping the subject alive and sharing your enthousiasm, you can help t
 
 While using the software you may think of ways to make things better. Please let us know by filing an issue at the [http://dft.ba/-rsis issue tracker]. Always be as specific, as detailed and as complete as you can. See also [[Issues and milestones]].
 
-= Respond to issues =
+= React to issues =
 
 Depending on the issue you might be able to help, for example by answering a question, by fixing a bug or by testing something as requested. See also [[Issues and milestones]].
 
 = Pick an idea from the list =
 
-We have a [[list of free ideas]]. You can try to implement one and push it to your fork. Before you start, check out our [[general GitHub workflow]] guidelines.
+We have a [[list of free ideas]]. You can try to implement one and push it to your fork. Before you start, check out our [[workflow]] guidelines.
 
 = Add ideas to the list =
 
@@ -29,21 +29,21 @@ Your ideas may inspire other participants even if you don't want to execute them
 
 = Execute your own idea =
 
-Just branch from master, add your code and push to your fork (see [[General GitHub workflow]]).
+Just branch from master, add your code and push to your fork (see [[Workflow]]).
 
 ''If'' you're contributing code that your wrote previously and ''if'' that code wasn't written with platform-neutrality in mind, or ''if'' the contribution you're planning to make is very big, it's recommended that you post your intentions to the [http://dft.ba/-rst forum thread] first. That way the others can help you make a plan.
 
-Of course, posting about your plans is always a good idea! See [[Communication channels]].
+Of course, communicating about your plans is always a good idea! See [[Communication channels]].
 
 Small contributions work best in practice. If you want to create something entirely new that is big, try to cut it into pieces first.
 
 = Collaborate =
 
-Meaning "two or more people working on the same branch in different forks of the repository during overlapping periods of time". See [[General GitHub workflow#Collaboration]]. Consult [http://help.github.com/ GitHub Help] for more information.
+Meaning "two or more people working on the same branch in different forks of the repository during overlapping periods of time". See [[Workflow#collaboration]]. Consult [http://help.github.com/ GitHub Help] for more information.
 
 = Pick up where somebody else left =
 
-Somebody pushed a branch with a half-finished program to their fork... a year ago. That's frustrating for everyone involved, including the author. So if the author doesn't disagree, everone will be grateful if you finish the job. See [[General GitHub workflow]] and the [http://dft.ba/-rsnw network graph].
+Somebody pushed a branch with a half-finished program to their fork... a year ago. That's frustrating for everyone involved, including the author. So if the author agrees, everyone will be grateful if you finish the job. See [[Workflow]] and the [http://dft.ba/-rsnw network graph] for seemingly dead ends.
 
 = Set a milestone =
 
