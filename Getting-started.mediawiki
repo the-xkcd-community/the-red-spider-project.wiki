@@ -6,11 +6,11 @@ In addition to some basic terminal skills, you need to have [http://python.org/d
 
 = Obtaining a copy of the project =
 
-There are two ways of obtaining the project. The first is recommended, but it requires you to install [http://git-scm.com/ Git]. The second option only requires a zip archive extracting program, but it rules out the future possibility to [[Getting involved|contribute]] to the project.
+There are two ways of obtaining the project. The first is recommended, but it requires you to install [http://git-scm.com/ Git]. The second option only requires a zip archive extracting program, but it doesn't allow you to [[Getting involved|contribute]] to the repository.
 
-== Option 1: Fork and clone the repository to your computer ==
+== Option 1: fork and clone the repository ==
 
-If you haven't done so before, [http://gitimmersion.com/index.html install and learn to use Git] (you can skip the tutorials if you're not planning to contribute yet). After that you can just [https://help.github.com/articles/fork-a-repo fork and clone]. It is recommended that you clone the repository somewhere in your home directory so you don't need to mess with permissions.
+If you haven't done so before, [http://gitimmersion.com/index.html install and learn to use Git]. If you're not planning to contribute yet you don't need to take the tutorials, otherwise just take them until you feel ready to begin. After that you can just [https://help.github.com/articles/fork-a-repo fork and clone]. It is recommended that you clone the repository somewhere in your home directory so you don't need to mess with permissions.
 
 == Option 2: download and extract the zip archive ==
 
@@ -45,3 +45,4 @@ If can't get things to work, ask for help on the [http://dft.ba/-rst xkcd forums
 = See also =
 
 * [[Getting involved]]
+* [[Questions and Answers]]
