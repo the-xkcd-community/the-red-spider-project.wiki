@@ -1,8 +1,12 @@
 The Red Spider Project wiki is still very young. Here's how you can help out.
 
-= Click on red links =
+= Click on a red link =
 
 This will bring you straight to a form for creating the missing page.
+
+= ... or create a new page =
+
+That's also fine, if you can think of a topic that needs to be covered and doesn't have a name yet!
 
 = Use edit mode "MediaWiki" =
 
@@ -20,7 +24,11 @@ You can find a reference of the MediaWiki syntax [http://meta.wikimedia.org/wiki
 
 = Content and cross-linking =
 
-It doesn't really matter how you do it, the only thing of importance is that wiki pages answer relevant questions that people are likely to ask. Being clear and concise is more important than being complete or detailed. It's probably good to create many links to related information. A "See also" section can be a nice touch on some pages.
+It doesn't really matter how you how you structure your article, the only thing of importance is that wiki pages answer relevant questions that people are likely to ask. Being clear and concise is more important than being complete or detailed. It's probably good to create many links to related information. A "See also" section can be a nice touch on some pages.
+
+= How to decide whether to link to your page from Home =
+
+Not all pages need to have a direct link from [[Home]]. Consider whether the topic is as general and of as central importance as the other topics linked from Home. If unsure, just do whatever comes to your mind first; if somebody disagrees with your choice they can always change it.
 
 = Don't be afraid =
 
@@ -31,4 +39,5 @@ Speaking of which: if you see a way in which a page could be improved, please do
 = Sources that you can use =
 
 * The [http://dft.ba/-rst forum thread] holds a lot of information, but you need to collect and organise it all by yourself.
+* The [http://dft.ba/-rsrr Readme] is a bit outdated at this time, but it contains information that isn't in the wiki yet.
 * Your own experience with the project.
