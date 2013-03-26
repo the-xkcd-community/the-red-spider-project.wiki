@@ -1,0 +1,25 @@
+The total of all processes going on in and around the GitHub repository is a complex of cycles within cycles within cycles. This page aims to explain the activities and help you find your way in the workflow. By now you should have read [[Getting started]] and the introduction of [[Getting involved]]; you should also have a basic understanding of Git and branches.
+
+As you read through the page, you'll find that '''branches''' and '''issues''' are mentioned very often. For a visual illustration of our branches, open the [http://dft.ba/-rsnw network graph]; for concrete examples of issues, open the [http://dft.ba/-rsis issue tracker]. Keep those pages within mousereach while you read this page, you'll want to have a look at them once in a while.
+
+= Overview =
+
+== Macroscopic (the outermost cycle): topic branches splitting from and merging into master ==
+
+A '''topic branch''' (in our project) is any branch that isn't the '''master branch''' (i.e. the one called "master"). It's called "topic" because you use it to work on a specific ''topic'', such as a new feature or an entirely new program. The master branch integrates all the finished topics. Note that there are many forks of the repository but there's only one true integration branch: the master branch of the root repository (i.e. the one that all others were forked from and the one that this wiki belongs to). When we say "master" without further qualification we always mean the one true integration branch. Topic branches however can be in any fork.
+
+So what happens is this: somebody starts a new branch (in their own fork) to work on a topic. After a while the topic is done and the author(s) issue a pull request (indeed a pull request is a special kind of issue).  Other project members react to the pull request and help to verify that everything is in order; some final polishing might need to be done. Finally when the pull request is granted, the topic branch is merged into master and the cycle repeats.
+
+There's something deep about that final merge. From the moment that the branches went apart, either has been receiving changes that the other didn't. The topic branch accumulated topic-related work while the integration branch collected the results of other topic branches. Through the merge, each branch is brought up-to-date with the state of the other. Consider that while you watch the network graph!
+
+== Microscopic (the innermost cycle): commit after commit ==
+
+Where a topic branch represents a large unit of work, a commit represents a small unit of work. Each commit within the branch holds a (small) step towards completion of the topic. For example, suppose that the topic is to add a "Hello, world!" program: one step could be to actually add the source file of that program, one step could be to have [[setup.py]] install it, and one step could be to update Readme.md in order to mention it.
+
+''Work in progress...''
+
+== Mesoscopic: major events in the lifetime of a topic branch ==
+
+= Your workflow =
+
+= More to come (work in progress) =
