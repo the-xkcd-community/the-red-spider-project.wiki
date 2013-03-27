@@ -14,6 +14,17 @@ No. You'll learn along the way.
 
 Don't worry! First of all note that you can [[Getting involved|get involved]] without programming. Secondly, if it's your kind of thing you can probably learn to program fairly quickly. Consider [https://en.wikipedia.org/wiki/Logo_(programming_language) Logo], look up tutorials for any language of your choosing on the web, or subscribe to the [http://forums.xkcd.com xkcd forums] and let the community guide you!
 
+= I fixed some of your code. How do I give the patch to you? =
+
+Thank you! Please [http://gitimmersion.com install Git] (you can skip the tutorials for now), [https://help.github.com/articles/fork-a-repo fork and clone our repository], go to the root directory of the project with your terminal or command prompt, replace the affected files with your improved versions, and run the following commands:
+
+<pre>git commit -a -m "Short description of your improvements"
+git push</pre>
+
+Finally, go to your fork on the GitHub website and do a [https://help.github.com/articles/creating-a-pull-request pull request].
+
+For a more elaborate version of these instructions, read [[Getting started]], [[Getting involved]] and [[Workflow]].
+
 = I'd like to contribute something that I wrote before. How? =
 
 Read [[Getting involved]] and follow the instructions. If your program has few source files, add them to <code>$RED_SPIDER_ROOT/src</code> and push the changes to your fork. If there are many source files, put them in their own subdirectory. If you need help integrating your stuff with the rest of the project, post an [http://dft.ba/-rsis issue]. See also [[Issues and milestones]].
