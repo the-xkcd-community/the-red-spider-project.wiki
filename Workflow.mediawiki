@@ -1,8 +1,8 @@
-The total of all processes going on in and around the GitHub repository is a complex of cycles within cycles within cycles. This page aims to explain the activities and help you find your way in the workflow. By now you should have read [[Getting started]] and the introduction of [[Getting involved]]; you should also have a basic understanding of Git and branches.
+The collective workflow of all participants of the Red Spider Project, i.e. the total of all processes going on in and around the GitHub repository, is a complex of cycles within cycles within cycles. This page aims to explain the activities and help you create your own workflow amidst them. By now you should have read [[Getting started]] and the introduction of [[Getting involved]]; you should also have a basic understanding of Git and branches.
 
 As you read through the page, you'll find that '''branches''' and '''issues''' are mentioned very often. For a visual illustration of our branches, open the [http://dft.ba/-rsnw network graph]; for concrete examples of issues, open the [http://dft.ba/-rsis issue tracker]. Keep those pages within mousereach while you read this page, you'll want to have a look at them once in a while.
 
-= Overview =
+= Perspective 1: the collective workflow =
 
 == Macroscopic (the outermost cycle): topic branches splitting from and merging into master ==
 
@@ -16,10 +16,16 @@ There's something deep about that final merge. From the moment that the branches
 
 Where a topic branch represents a large unit of work, a commit represents a small unit of work. Each commit within the branch holds a (small) step towards completion of the topic. For example, suppose that the topic is to add a "Hello, world!" program: one step could be to actually add the source file of that program, one step could be to have [[setup.py]] install it, and one step could be to update Readme.md in order to mention it.
 
-''Work in progress...''
+Directly after a commit, the programmer's private repository is up-to-date with all work the programmer has done so far. However it's doomed to be out-of-date as soon as the programmer starts working again. The programmer collects enough changes and then commits again. A very small amount of work can already be enough though; so small, that a programmer is likely to complete a commit before taking a long-ish break. So the commits are a series of small updates to the private repository, just like the merges into master are a series of large updates to the project as a whole.
 
 == Mesoscopic: major events in the lifetime of a topic branch ==
 
-= Your workflow =
+A common event is when a local topic branch is pushed to a programmer's public fork. They might for example do this when they stop working for now and they want to secure the commits that they produced. Having a branch pushed to one's public fork has several advantages; it provides an off-site backup, it lets others have a peek at what they've done so far and it allows them to ask others for help, for example to test whether something works on a platform that they don't have access to. Such requests for help are typically done through the issue tracker.
+
+Another event that may occur during the lifetime of a topic branch is merging master into it (instead of the other way round, which is what happens when a topic branch ends). For long-living topic branches, this can be done every once in a while to make sure that the programmer is still basing their work on the right assumptions. It can also be a way to obtain useful features that have recently been merged into master from another topic branch.
+
+Still more things can happen to a topic branch. It might occasionally have changes pulled in from somebody else's version of the branch, when programmers are collaborating (see [[workflow#collaboration|Collaboration]]). It might also spawn and merge its own subbranches, either to try out alternative approaches to the same problem or because a subtopic is large enough to warrant its own branch. Finally, an unlucky topic branch might be abandoned, for example because it seems to be a failed experiment or because the programmer got distracted by matters of life and forgot about it.
+
+= Perspective 2: your workflow (todo) =
 
 = More to come (work in progress) =
