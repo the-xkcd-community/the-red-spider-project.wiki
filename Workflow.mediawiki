@@ -1,4 +1,4 @@
-The collective workflow of all participants of the Red Spider Project, i.e. the total of all processes going on in and around the GitHub repository, is a complex of cycles within cycles within cycles. This page aims to explain the activities and help you create your own workflow amidst them. By now you should have read [[Getting started]] and the introduction of [[Getting involved]]; you should also have a basic understanding of Git and branches.
+The collective workflow of all participants of the Red Spider Project, i.e. the total of all processes going on in and around the GitHub repository, is a complex of cycles within cycles within cycles. This page aims to explain the activities and help you create your own workflow amidst them. By now you should have read [[Getting started]] and the introduction of [[Getting involved]]; you should already have [https://help.github.com/articles/fork-a-repo forked and cloned] this repository and you should be watching it (don't "unwatch" it as the GitHub tutorial suggests!).
 
 As you read through the page, you'll find that '''branches''' and '''issues''' are mentioned very often. For a visual illustration of our branches, open the [http://dft.ba/-rsnw network graph]; for concrete examples of issues, open the [http://dft.ba/-rsis issue tracker]. Keep those pages within mousereach while you read this page, you'll want to have a look at them once in a while.
 
@@ -26,6 +26,92 @@ Another event that may occur during the lifetime of a topic branch is merging ma
 
 Still more things can happen to a topic branch. It might occasionally have changes pulled in from somebody else's version of the branch, when programmers are collaborating (see [[workflow#collaboration|Collaboration]]). It might also spawn and merge its own subbranches, either to try out alternative approaches to the same problem or because a subtopic is large enough to warrant its own branch. Finally, an unlucky topic branch might be abandoned, for example because it seems to be a failed experiment or because the programmer got distracted by matters of life and forgot about it.
 
-= Perspective 2: your workflow (todo) =
+= Perspective 2: your personal workflow =
+
+All Git examples below assume that your working directory is <code>$RED_SPIDER_ROOT</code>.
+
+The first time before you start doing work on the Red Spider Project, you might want to run <code>git config -e</code> and paste the following lines in the configuration file, then save:
+
+<pre>[branch "master"]
+	remote = upstream
+	merge = refs/heads/master</pre>
+
+This ensures that when you do
+
+<pre>git checkout master
+git pull</pre>
+
+You'll automatically receive the latest changes on <code>upstream/master</code>, i.e. the master branch of the central repository. Of course this assumes that you added the central repository as the "upstream" remote, as explained in the GitHub forking tutorial. The remainder of this section assumes that you have done the latter and that you also added the above configuration lines.
+
+== Create a topic branch ==
+
+Whenever you start working on a new ''topic'', such as a feature, a redesign or a new program, you create a new branch with a name that hints after the topic. For example when you're going to factor out duplicate code in your <code>spaghettimonster</code> command, you could call the branch <code>spaghettimonster-refactor</code>:
+
+<pre>git checkout master
+git pull
+git checkout -b spaghettimonster-refactor</pre>
+
+The last command is the one that actually creates the branch. You first checkout master because that's where you want you topic branch to split off, and you do the pull in between to make sure that you start your new branch with an up-to-date version of the project software.
+
+It's fine to have multiple topic branches in parallel. For example one for factoring out your <code>spaghettimonster</code>, one for adding achievements to your tic-tac-toe game and one for trying out an idea that you have for [[setup.py]]. In fact, part of the reason that branches were invented is that they help you work on multiple things at the same time!
+
+For now, we'll assume that you're working on <code>spaghettimonster-refactor</code>.
+
+== Hack, commit, hack, commit... ==
+
+Try to commit "atomic" units of work. For example, you can commit "Factor out the spaghetti winding pattern" separately from "Create a spaghetti class". This isn't a very strict rule, though; especially when you're adding a program (or something else, such as a SVG file) that you created before, naturally you don't have to cut it into little commits first.
+
+As a rule of thumb, new source files go directly into the <code>src</code> directory, not in a subdirectory. Only create a subdirectory if your program consists of many source files. See [[Project directory overview]] for more information.
+
+== Attribute yourself ==
+
+Whenever you create a new source file, you should introduce a comment section at the top stating that you hold the copyright. It should also refer to the Red Spider Project License. Check the [[minimal requirements]] for an example.
+
+If you work on a source file that somebody else created and you're contributing to the program logic, you should add your name to the copyright statement. If you're not contributing to the program logic you may either add a "minor contributions by..." line, or add your name to the Authors.txt file if you didn't do that yet.
+
+SVG files, and possibly other file types that are based on markup languages, may contain special sections that are meant for copyright information (Inkscape is known to let you access that section). Use those sections.
+
+In all other cases where you edit a file, add your name to the Authors.txt.
+
+== Push your branch ==
+
+The first time that you push your branch you might have to specify its name explicitly, like this: <code>git push spaghettimonster-refactor</code>. After that you can just <code>git push</code>. Protip: if you run <code>git config --global push.default current</code>, a bare <code>git push</code> will always mean "push the current branch to origin", whether you pushed it before or not. Another protip: <code>git push --all --prune</code> will bring your public fork entirely up-to-date with your private repo.
+
+There are many reasons why you might want to push. For example:
+
+* because you need help (see below);
+* because your hacking day is over and you like to have a remote backup;
+* because you like to show off what you've accomplished so far;
+* because you're collaborating with somebody else (see [[workflow#collaboration|Collaboration]]);
+* because you're finished working on the topic and you're going to do a pull request (see further below).
+
+== Ask for help ==
+
+Perhaps you can't get a piece of code to work, or perhaps you do get it to work but you're wondering whether it works on other platforms as well. You might also get in trouble because somebody else's command is not behaving as you expect. Whatever is your problem, the way to get help is to [https://github.com/the-xkcd-community/the-red-spider-project/issues/new create a new issue]. The issue tracker is like our dedicated forum for discussing concrete work that needs to be done.
+
+Make sure to
+
+* choose a descriptive title, e.g. "please test whether spaghetti winding works on Windows";
+* mention your branch somewhere in the message, e.g. "yourgithubname/spaghettimonster-refactor";
+* explain your problem or your motivation for the work you're doing;
+* precisely describe what steps lead to the problem, if your problem is a bug;
+* clearly describe what you're trying to achieve, if you can't get something to work;
+* explain very precisely how to test your work, if that is what you ask for.
+
+See the [http://dft.ba/-rsis issue list] for examples.
+
+== Get your program to be installed ==
+
+If you don't do anything, your source files will just sit in the <code>src</code> directory. Users who run [[rsshell]] and who don't actively seek out the source files -- as they're not aware that there's hidden treasure in there -- will not automagically be able to run them by just typing <code>spaghettimonster</code>.<br />
+Your options are:
+
+# Edit [[setup.py]] so it will do it for you (if your program is written in Python or if you're clever enough to figure out how to have setup.py do the same thing for other interpreted languages).
+# Create a build file (makefile, jamfile, SCons file...) in the <code>src</code> directory with the same name as your program, which puts any intermediate build products in the <code>build</code> directory and installs the executable in the <code>bin</code> directory. In this case you still need to edit setup.py so that it will run your build file.
+# If neither of the above options is feasible, create a text file in the <code>doc</code> directory that explains how to build your program. Add a line to the <code>farewell_msg</code> in setup.py to notify users about the build documentation.
+# Have somebody help you. So that means push your branch and submit an issue!
+
+Unfortunately the project currently lacks a decent build system, so getting something to be installed can be a real brainteaser. Hopefully things will improve considerably in the near future.
+
+== More to come (work in progress) ==
 
 = More to come (work in progress) =
