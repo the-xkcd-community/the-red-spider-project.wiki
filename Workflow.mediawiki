@@ -110,8 +110,50 @@ Your options are:
 # If neither of the above options is feasible, create a text file in the <code>doc</code> directory that explains how to build your program. Add a line to the <code>farewell_msg</code> in setup.py to notify users about the build documentation.
 # Have somebody help you. So that means push your branch and submit an issue!
 
-Unfortunately the project currently lacks a decent build system, so getting something to be installed can be a real brainteaser. Hopefully things will improve considerably in the near future.
+Unfortunately the project currently lacks a decent build system, so getting something to be installed can be a real brainteaser. Hopefully things will improve considerably [[state of the art#plans|in the near future]].
 
-== More to come (work in progress) ==
+== Update the markdown files ==
+
+Depending on what you've done, you may need to update Readme.md or Dependencies.md. For example, if you're the first to contribute a Haskell program, you'll have to add Haskell to the list of programming languages in Dependencies.md.
+
+If you edited any markdown file (Readme, Dependencies or whatever), the first thing you should check after pushing your branch is whether the markdown renders correctly. To do so, go to your GitHub fork, pick your branch from the dropdown menu and navigate to the relevant markdown files.
+
+== Do a pull request ==
+
+Here comes the exciting stuff! When you're done working on your topic, push the branch to your fork and do a [https://help.github.com/articles/creating-a-pull-request pull request]. The head branch is your topic branch, e.g. <code>spaghettimonster-refactor</code>. The base repository is the-xkcd-community/the-red-spider-project and the base branch is master, but those should be selected automatically.
+
+When you do a pull request, what you're actually asking for is that your branch will be merged into the integration branch (i.e. the-xkcd-community/master). In other words, what you're saying is "my work seems done, let's make it truly part of the project!". But before that can happen we first need to do some checks, which is why a pull request is also an issue.
+
+In particular, when you do a pull request we'll want to check that
+
+* your stuff meets the [[minimal requirements]];
+* everything that's supposed to work works on all supported platforms.
+
+If for whatever reason your branch doesn't pass the checks, don't worry; your pull request simply remains open until the wrinkles have been ironed out and then your pull request will be granted after all. You can keep pushing new commits to your branch will the pull request is open, so there's nothing "final" about a pull request.
+
+To help your pull request get handled as switfly as possible, follow all the rules that also apply for any other issue (see [[workflow#ask-for-help|above]]). In particular, make sure that the title includes a very short description of the topic and that it states which platforms still need testing, if any. For an example of a pull request, consider [https://github.com/the-xkcd-community/the-red-spider-project/pull/15 #15].
+
+== Pull in master ==
+
+After your pull request is granted, you live in the peculiar situation that the central repository has your branch merged into master but your own private repo and public fork don't. You fix that with the following commands:
+
+<pre>git checkout master
+git pull
+git branch -d spaghettimonster-refactor
+git push --all --prune</pre>
+
+Note that you remove the <code>spaghettimonster-refactor</code> branch. Your work on that topic is done, so you'll just create a new topic branch if you're going to work on <code>spaghettimonster</code> again.
+
+You might also want to pull in master for other reasons at other points during your workflow. Especially if you created your topic branch long ago, you might want to merge the latest state of the integration branch into it. For example because it helps you work with the latest state of the project, or because you want to take advantage of cool stuff that was merged in the meanwhile. To do it, just make sure that your working topic branch is clean (i.e. commit after any edits that are still pending), then run <code>git pull upstream master</code>.
+
+== Help others ==
+
+Others need help too! So [https://help.github.com/articles/watching-repositories watch] this repository, and when a new issue appears, please consider whether you might be able to help!
+
+= Collaboration =
+
+By "collaboration", we here mean "two or more people working on the same topic branch". There are two main approaches.
+
+'''Approach 1''': each collaborator pushes to their own public fork. One collaborator keeps the "central version" of the branch; that collaborator pulls in all the work of the others. (to be continued)
 
 = More to come (work in progress) =
