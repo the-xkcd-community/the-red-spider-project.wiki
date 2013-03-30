@@ -1,32 +1,10 @@
-The collective workflow of all participants of the Red Spider Project, i.e. the total of all processes going on in and around the GitHub repository, is a complex of cycles within cycles within cycles. This page aims to explain the activities and help you create your own workflow amidst them. By now you should have read [[Getting started]] and the introduction of [[Getting involved]]; you should already have [https://help.github.com/articles/fork-a-repo forked and cloned] this repository and you should be watching it (don't "unwatch" it as the GitHub tutorial suggests!).
+''The Readme file provides a slightly different version of the workflow. This page is more up-to-date and provides more information, so you should adhere to the version of this page instead. The Readme file will be updated sometime soon-ish.''
 
-As you read through the page, you'll find that '''branches''' and '''issues''' are mentioned very often. For a visual illustration of our branches, open the [http://dft.ba/-rsnw network graph]; for concrete examples of issues, open the [http://dft.ba/-rsis issue tracker]. Keep those pages within mousereach while you read this page, you'll want to have a look at them once in a while.
+By now you should have read [[Getting started]] and the introduction of [[Getting involved]]; you should already have [https://help.github.com/articles/fork-a-repo forked and cloned] this repository and you should be watching it (don't "unwatch" it as the GitHub tutorial suggests!).
 
-= Perspective 1: the collective workflow =
+As you read through the page, you'll find that '''branches''' and '''issues''' are mentioned very often. For a visual illustration of our branches, open the [http://dft.ba/-rsnw network graph]; for concrete examples of issues, open the [http://dft.ba/-rsis issue tracker]. Keep those pages within mousereach while you read this page, just in case you'll want to have a look at them.
 
-== Macroscopic (the outermost cycle): topic branches splitting from and merging into master ==
-
-A '''topic branch''' (in our project) is any branch that isn't the '''master branch''' (i.e. the one called "master"). It's called "topic" because you use it to work on a specific ''topic'', such as a new feature or an entirely new program. The master branch integrates all the finished topics. Note that there are many forks of the repository but there's only one true integration branch: the master branch of the root repository (i.e. the one that all others were forked from and the one that this wiki belongs to). When we say "master" without further qualification we always mean the one true integration branch. Topic branches however can be in any fork.
-
-So what happens is this: somebody starts a new branch (in their own fork) to work on a topic. After a while the topic is done and the author(s) issue a pull request (indeed a pull request is a special kind of issue).  Other project members react to the pull request and help to verify that everything is in order; some final polishing might need to be done. Finally when the pull request is granted, the topic branch is merged into master and the cycle repeats.
-
-There's something deep about that final merge. From the moment that the branches went apart, either has been receiving changes that the other didn't. The topic branch accumulated topic-related work while the integration branch collected the results of other topic branches. Through the merge, each branch is brought up-to-date with the state of the other. Consider that while you watch the network graph!
-
-== Microscopic (the innermost cycle): commit after commit ==
-
-Where a topic branch represents a large unit of work, a commit represents a small unit of work. Each commit within the branch holds a (small) step towards completion of the topic. For example, suppose that the topic is to add a "Hello, world!" program: one step could be to actually add the source file of that program, one step could be to have [[setup.py]] install it, and one step could be to update Readme.md in order to mention it.
-
-Directly after a commit, the programmer's private repository is up-to-date with all work the programmer has done so far. However it's doomed to be out-of-date as soon as the programmer starts working again. The programmer collects enough changes and then commits again. A very small amount of work can already be enough though; so small, that a programmer is likely to complete a commit before taking a long-ish break. So the commits are a series of small updates to the private repository, just like the merges into master are a series of large updates to the project as a whole.
-
-== Mesoscopic: major events in the lifetime of a topic branch ==
-
-A common event is when a local topic branch is pushed to a programmer's public fork. They might for example do this when they stop working for now and they want to secure the commits that they produced. Having a branch pushed to one's public fork has several advantages; it provides an off-site backup, it lets others have a peek at what they've done so far and it allows them to ask others for help, for example to test whether something works on a platform that they don't have access to. Such requests for help are typically done through the issue tracker.
-
-Another event that may occur during the lifetime of a topic branch is merging master into it (instead of the other way round, which is what happens when a topic branch ends). For long-living topic branches, this can be done every once in a while to make sure that the programmer is still basing their work on the right assumptions. It can also be a way to obtain useful features that have recently been merged into master from another topic branch.
-
-Still more things can happen to a topic branch. It might occasionally have changes pulled in from somebody else's version of the branch, when programmers are collaborating (see [[workflow#collaboration|Collaboration]]). It might also spawn and merge its own subbranches, either to try out alternative approaches to the same problem or because a subtopic is large enough to warrant its own branch. Finally, an unlucky topic branch might be abandoned, for example because it seems to be a failed experiment or because the programmer got distracted by matters of life and forgot about it.
-
-= Perspective 2: your personal workflow =
+= Your personal workflow =
 
 All Git examples below assume that your working directory is <code>$RED_SPIDER_ROOT</code>.
 
@@ -41,11 +19,11 @@ This ensures that when you do
 <pre>git checkout master
 git pull</pre>
 
-You'll automatically receive the latest changes on <code>upstream/master</code>, i.e. the master branch of the central repository. Of course this assumes that you added the central repository as the "upstream" remote, as explained in the GitHub forking tutorial. The remainder of this section assumes that you have done the latter and that you also added the above configuration lines.
+You'll automatically receive the latest changes on <code>upstream/master</code>, i.e. the master branch of the central repository (a.k.a. the integration branch). Of course this assumes that you added the central repository (the one this wiki belongs to) as the "upstream" remote, as explained in the GitHub forking tutorial. The remainder of this section assumes that you have done the latter and that you also added the above configuration lines.
 
 == Create a topic branch ==
 
-Whenever you start working on a new ''topic'', such as a feature, a redesign or a new program, you create a new branch with a name that hints after the topic. For example when you're going to factor out duplicate code in your <code>spaghettimonster</code> command, you could call the branch <code>spaghettimonster-refactor</code>:
+Whenever you start working on a new ''topic'', such as a feature, a redesign or a new program, you create a new branch with a name that hints at the topic. For example when you're going to factor out duplicate code in your <code>spaghettimonster</code> command, you could call the branch <code>spaghettimonster-refactor</code>:
 
 <pre>git checkout master
 git pull
@@ -59,7 +37,7 @@ For now, we'll assume that you're working on <code>spaghettimonster-refactor</co
 
 == Hack, commit, hack, commit... ==
 
-Try to commit "atomic" units of work. For example, you can commit "Factor out the spaghetti winding pattern" separately from "Create a spaghetti class". This isn't a very strict rule, though; especially when you're adding a program (or something else, such as a SVG file) that you created before, naturally you don't have to cut it into little commits first.
+Try to commit "atomic" units of work. For example, you can commit "Factor out the spaghetti winding pattern" separately from "Create the Spaghetti class". This isn't a very strict rule, though; especially when you're adding a program (or something else, such as a SVG file) that you created before, naturally you don't have to cut it into little commits first.
 
 As a rule of thumb, new source files go directly into the <code>src</code> directory, not in a subdirectory. Only create a subdirectory if your program consists of many source files. See [[Project directory overview]] for more information.
 
@@ -75,7 +53,7 @@ In all other cases where you edit a file, add your name to the Authors.txt.
 
 == Push your branch ==
 
-The first time that you push your branch you might have to specify its name explicitly, like this: <code>git push spaghettimonster-refactor</code>. After that you can just <code>git push</code>. Protip: if you run <code>git config --global push.default current</code>, a bare <code>git push</code> will always mean "push the current branch to origin", whether you pushed it before or not. Another protip: <code>git push --all --prune</code> will bring your public fork entirely up-to-date with your private repo.
+The first time that you push your branch you might have to specify its name explicitly, like this: <code>git push spaghettimonster-refactor</code>. After that you can just <code>git push</code>. Protip: if you run <code>git config --global push.default current</code>, a bare <code>git push</code> will always mean "push the current branch to origin", whether you pushed it before or not. Another protip: <code>git push --all --prune</code> will bring your public fork entirely up-to-date with your private repo. But don't do the latter if your private repo holds commits that you might want to rebase or reorder, changing history after publishing is a bad idea!
 
 There are many reasons why you might want to push. For example:
 
@@ -92,7 +70,7 @@ Perhaps you can't get a piece of code to work, or perhaps you do get it to work 
 Make sure to
 
 * choose a descriptive title, e.g. "please test whether spaghetti winding works on Windows";
-* mention your branch somewhere in the message, e.g. "yourgithubname/spaghettimonster-refactor";
+* mention your branch either in the title or in the message, e.g. "yourgithubname/spaghettimonster-refactor";
 * explain your problem or your motivation for the work you're doing;
 * precisely describe what steps lead to the problem, if your problem is a bug;
 * clearly describe what you're trying to achieve, if you can't get something to work;
@@ -105,31 +83,43 @@ See the [http://dft.ba/-rsis issue list] for examples.
 If you don't do anything, your source files will just sit in the <code>src</code> directory. Users who run [[rsshell]] and who don't actively seek out the source files -- as they're not aware that there's hidden treasure in there -- will not automagically be able to run them by just typing <code>spaghettimonster</code>.<br />
 Your options are:
 
-# Edit [[setup.py]] so it will do it for you (if your program is written in Python or if you're clever enough to figure out how to have setup.py do the same thing for other interpreted languages).
-# Create a build file (makefile, jamfile, SCons file...) in the <code>src</code> directory with the same name as your program, which puts any intermediate build products in the <code>build</code> directory and installs the executable in the <code>bin</code> directory. In this case you still need to edit setup.py so that it will run your build file.
+# Edit [[setup.py]] so it will install your command (if your program is written in Python or if you're clever enough to figure out how to have setup.py do the same thing for other interpreted languages).
+# Create a build file (makefile, jamfile, SCons file...) in the <code>src</code> directory with the same name as your program, which puts any intermediate build products in the <code>build</code> directory and installs the executable in the <code>bin</code> directory (see also [[Project directory overview]]). In this case you still need to edit setup.py so that it will run your build file.
 # If neither of the above options is feasible, create a text file in the <code>doc</code> directory that explains how to build your program. Add a line to the <code>farewell_msg</code> in setup.py to notify users about the build documentation.
 # Have somebody help you. So that means push your branch and submit an issue!
 
 Unfortunately the project currently lacks a decent build system, so getting something to be installed can be a real brainteaser. Hopefully things will improve considerably [[state of the art#plans|in the near future]].
 
+== Experiment ==
+
+Suppose that, while working on <code>spaghettimonster-refactor</code>, you get a very exciting idea and you wonder whether it could work. No problem. After your next clean commit, just split off another branch: <code>git checkout -b spaghettimonster-coolexperiment</code>. Try out your idea, saving commits along the way. If at some point you decide that you want to keep the changes and use them in your main topic branch, just merge the experimental branch back into it:
+
+<pre>git checkout spaghettimonster-refactor
+git merge spaghettimonster-coolexperiment
+git branch -d spaghettimonster-coolexperiment</pre>
+
+Alternatively, you may just abandon the experimental branch if it doesn't work out the way you hoped for. Perhaps it may come in handy later, in which case you could rebase the branch on your then-current topic. If you're very disappointed you can also delete the branch (without tagging its head first) so the commits will be deleted on the next garbage collection.
+
+It could go the other way round as well. If you decide that you like your work on <code>spaghettimonster-coolexperiment</code> and that it obviates <code>spaghettimonster-refactor</code>, you can abandon the latter and work towards a pull request for <code>spaghettimonster-coolexperiment</code> instead.
+
 == Update the markdown files ==
 
 Depending on what you've done, you may need to update Readme.md or Dependencies.md. For example, if you're the first to contribute a Haskell program, you'll have to add Haskell to the list of programming languages in Dependencies.md.
 
-If you edited any markdown file (Readme, Dependencies or whatever), the first thing you should check after pushing your branch is whether the markdown renders correctly. To do so, go to your GitHub fork, pick your branch from the dropdown menu and navigate to the relevant markdown files.
+If you edited any markdown file (Readme, Dependencies or whatever), the first thing you should check after pushing your branch is whether the markdown renders correctly. To do so, go to your GitHub fork, pick your branch from the dropdown menu and navigate to the relevant markdown file(s).
 
 == Do a pull request ==
 
 Here comes the exciting stuff! When you're done working on your topic, push the branch to your fork and do a [https://help.github.com/articles/creating-a-pull-request pull request]. The head branch is your topic branch, e.g. <code>spaghettimonster-refactor</code>. The base repository is the-xkcd-community/the-red-spider-project and the base branch is master, but those should be selected automatically.
 
-When you do a pull request, what you're actually asking for is that your branch will be merged into the integration branch (i.e. the-xkcd-community/master). In other words, what you're saying is "my work seems done, let's make it truly part of the project!". But before that can happen we first need to do some checks, which is why a pull request is also an issue.
+When you do a pull request, what you're actually asking for is that your branch will be merged into the integration branch (i.e. the-xkcd-community/master). In other words, what you're saying is "my work seems done, let's make it truly part of the project!". But before that can happen we first need to do some checks, which is why a pull request also appears on the issue list.
 
 In particular, when you do a pull request we'll want to check that
 
 * your stuff meets the [[minimal requirements]];
 * everything that's supposed to work works on all supported platforms.
 
-If for whatever reason your branch doesn't pass the checks, don't worry; your pull request simply remains open until the wrinkles have been ironed out and then your pull request will be granted after all. You can keep pushing new commits to your branch will the pull request is open, so there's nothing "final" about a pull request.
+If for whatever reason your branch doesn't pass the checks, don't worry; your pull request simply remains open until the wrinkles have been ironed out and then your pull request will be granted after all. You can keep pushing new commits to your branch while the pull request is open, so there's nothing "final" about a pull request.
 
 To help your pull request get handled as switfly as possible, follow all the rules that also apply for any other issue (see [[workflow#ask-for-help|above]]). In particular, make sure that the title includes a very short description of the topic and that it states which platforms still need testing, if any. For an example of a pull request, consider [https://github.com/the-xkcd-community/the-red-spider-project/pull/15 #15].
 
@@ -140,7 +130,7 @@ After your pull request is granted, you live in the peculiar situation that the 
 <pre>git checkout master
 git pull
 git branch -d spaghettimonster-refactor
-git push --all --prune</pre>
+git push --prune</pre>
 
 Note that you remove the <code>spaghettimonster-refactor</code> branch. Your work on that topic is done, so you'll just create a new topic branch if you're going to work on <code>spaghettimonster</code> again.
 
@@ -148,12 +138,34 @@ You might also want to pull in master for other reasons at other points during y
 
 == Help others ==
 
-Others need help too! So [https://help.github.com/articles/watching-repositories watch] this repository, and when a new issue appears, please consider whether you might be able to help!
+Others need help too! So [https://help.github.com/articles/watching-repositories watch] this repository, and when a new issue appears, please consider whether you might be able to help.
 
 = Collaboration =
 
 By "collaboration", we here mean "two or more people working on the same topic branch". There are two main approaches.
 
-'''Approach 1''': each collaborator pushes to their own public fork. One collaborator keeps the "central version" of the branch; that collaborator pulls in all the work of the others. (to be continued)
+'''Approach 1''': each collaborator pushes to their own public fork. One collaborator keeps the "central version" of the branch; that collaborator pulls in all the work of the others from their public forks. The others then pull in that central version to their private repos in order to get up-to-date again. This may work through pull requests just like with the topic branches and the integration branch.
 
-= More to come (work in progress) =
+'''Approach 2''': one collaborator gives write access to their public fork to the others. Everyone pushes to and pulls from the same public repository.
+
+The advantage of approach 2 is that it is more direct than approach 1 and that no single person has the responsibility to keep everything together. The disadvantage is that it doesn't work very well when activity is high or when many collaborators are involved. Approach 1 also offers more redundancy and doesn't require anyone to set up special permissions for their public fork.
+
+Apart from the technical details with regard to branching and from the fact that you'll have to agree with your collaborators on who does what, your workflow remains the same otherwise.
+
+= The collective workflow =
+
+The whole of activities going on in and around our repository is a complex of cycles within cycles within cycles. The innermost cycle is the iterative committing of small changes. Each edit brings the working directory of the author out of sync with their private repository, each commit brings the repository up-to-date again.
+
+The middle cycle is a chaotic mess at the scale of one or a few topic branches: they get pushed, they get tested, they may occasionally pull in master, they may have satellite branches for experimentation and large subtopics, and they may be pushed and pulled back and forth between collaborators.
+
+The outermost cycle works at the scale of the entire project. Somebody starts a new branch to work on a topic. After a while the topic is done and the author(s) issue a pull request.  Other project members react to the pull request and help to verify that everything is in order; some final polishing might need to be done. Finally when the pull request is granted, the topic branch is merged into master and the cycle repeats. Multiple topic branches from different team members might be going through this cycle at different stages, simultaneously.
+
+There's something deep about that final merge. From the moment that the branches went apart, either has been receiving changes that the other didn't. The topic branch accumulated topic-related work while the integration branch collected the results of other topic branches. Through the merge, a commit is created which is up-to-date with the state of the other. That single commit, living on the integration branch, is holding the entire project until somebody pushes again. Consider that while you watch the network graph!
+
+= See also =
+
+* [[Branching]]
+* [[Issues and milestones]]
+* [[Communication channels]]
+* [[Project directory overview]]
+* [[Minimal requirements]]
