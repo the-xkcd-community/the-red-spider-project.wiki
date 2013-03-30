@@ -26,6 +26,10 @@ You can find a reference of the MediaWiki syntax [http://meta.wikimedia.org/wiki
 
 It doesn't really matter how you how you structure your article, the only thing of importance is that wiki pages answer relevant questions that people are likely to ask. Being clear and concise is more important than being complete or detailed. It's probably good to create many links to related information. A "See also" section can be a nice touch on some pages.
 
+= Always do a preview =
+
+Because things may look different from what you had in mind.
+
 = How to decide whether to link to your page from Home =
 
 Not all pages need to have a direct link from [[Home]]. Consider whether the topic is as general and of as central importance as the other topics linked from Home. If unsure, just do whatever comes to your mind first; if somebody disagrees with your choice they can always change it.
