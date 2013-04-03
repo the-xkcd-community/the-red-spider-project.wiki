@@ -1,6 +1,6 @@
 = Prerequisites =
 
-You need to have a very basic understanding of your [https://en.wikipedia.org/wiki/Terminal_emulator terminal emulator] (command prompt in Windows). If don't have that yet, it is recommended that you look for a quick tutorial on the internet before proceeding. Most essential is that you know how to navigate around your filesystem.
+You need to have a very basic understanding of your [https://en.wikipedia.org/wiki/Terminal_emulator terminal emulator] (command prompt in Windows). If you don't have that yet, it is recommended that you look for a quick tutorial on the internet before proceeding. Most essential is that you know how to navigate around your filesystem.
 
 In addition to some basic terminal skills, you need to have [http://python.org/download/ Python 2.7] installed.
 
@@ -14,7 +14,7 @@ If you haven't done so before, [http://gitimmersion.com/index.html install and l
 
 == Option 2: download and extract the zip archive ==
 
-[https://github.com/the-xkcd-community/the-red-spider-project/archive/master.zip Direct download]. Extract it somewhere in your home directory. If you don't have zip extractor yet, [http://www.7-zip.org/ 7zip] is a good choice for Windows.
+[https://github.com/the-xkcd-community/the-red-spider-project/archive/master.zip Direct download]. Extract it somewhere in your home directory. If you don't have a zip extractor yet, [http://www.7-zip.org/ 7zip] is a good choice for Windows.
 
 = Running the installer =
 
