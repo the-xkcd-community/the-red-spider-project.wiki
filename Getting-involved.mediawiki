@@ -31,7 +31,7 @@ Your ideas may inspire other participants even if you don't want to execute them
 
 Just branch from master, add your code and push to your fork (see [[Workflow]]).
 
-''If'' you're contributing code that your wrote previously and ''if'' that code wasn't written with platform-neutrality in mind, or ''if'' the contribution you're planning to make is very big, it's recommended that you post your intentions to the [http://dft.ba/-rst forum thread] first. That way the others can help you make a plan.
+''If'' you're contributing code that you wrote previously and ''if'' that code wasn't written with platform-neutrality in mind, or ''if'' the contribution you're planning to make is very big, it's recommended that you post your intentions to the [http://dft.ba/-rst forum thread] first. That way the others can help you make a plan.
 
 Of course, communicating about your plans is always a good idea! See [[Communication channels]].
 
