@@ -28,7 +28,7 @@ If you haven't done so before, [http://gitimmersion.com/index.html install and l
 
 = Trying out the software =
 
-When using the Red Spider Project software you always start by running rsshell (rsshell'''.py''' on Windows; please bear with us until we fix that cosmetic inconvenience). It's like your portal to the Red Spider world. Once you're in that world you can run the other commands that were installed (at present there are only three such commands but [[State of the art|more is on the way]]). For example you could try this:
+When using the Red Spider Project software you always start by running rsshell. It's like your portal to the Red Spider world. Once you're in that world you can run the other commands that were installed (at present there are only three such commands but [[State of the art|more is on the way]]). For example you could try this:
 
  xkcd-fetch -r
 
