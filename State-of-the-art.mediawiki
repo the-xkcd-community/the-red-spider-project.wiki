@@ -29,7 +29,7 @@ Currently setup.py can only "install" Python scripts because there hasn't been a
 
 Initially known as "the first command", this [https://en.wikipedia.org/wiki/Command-line_interface shell] wrapper creates a suitable [https://en.wikipedia.org/wiki/Environment_(computing) environment] for other Red Spider software to operate in. Inside rsshell you can run any installed Red Spider command by just typing its name. The environment that rsshell creates ensures that the programs can find all their stuff even if your [https://en.wikipedia.org/wiki/Working_directory working directory] happens to be at the other end of the filesystem.
 
-rsshell itself can always be run regardless of your working directory, thanks to setup.py. '''Note''' however that on Windows, you currently have to invoke it as "rsshell'''.py'''". This is a cosmetic issue that will be fixed soon.
+rsshell itself can always be run regardless of your working directory, thanks to setup.py.
 
 == xkcd-fetch ==
 
