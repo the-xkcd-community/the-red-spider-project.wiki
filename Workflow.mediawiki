@@ -160,7 +160,7 @@ The middle cycle is a chaotic mess at the scale of one or a few topic branches: 
 
 The outermost cycle works at the scale of the entire project. Somebody starts a new branch to work on a topic. After a while the topic is done and the author(s) issue a pull request.  Other project members react to the pull request and help to verify that everything is in order; some final polishing might need to be done. Finally when the pull request is granted, the topic branch is merged into master and the cycle repeats. Multiple topic branches from different team members might be going through this cycle at different stages, simultaneously.
 
-There's something deep about that final merge. From the moment that the branches went apart, either has been receiving changes that the other didn't. The topic branch accumulated topic-related work while the integration branch collected the results of other topic branches. Through the merge, a commit is created which is up-to-date with the state of the other. That single commit, living on the integration branch, is holding the entire project until somebody pushes again. Consider that while you watch the network graph!
+There's something deep about that final merge. From the moment that the branches went apart, either has been receiving changes that the other didn't. The topic branch accumulated topic-related work while the integration branch collected the results of other topic branches. Through the merge, a commit is created which is up-to-date with the state of both. That single commit, living on the integration branch, is holding the entire project until somebody pushes again. Consider that while you watch the network graph!
 
 = See also =
 
