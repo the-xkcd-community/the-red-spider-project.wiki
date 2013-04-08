@@ -1,13 +1,14 @@
 This page outlines the current state of the Red Spider Project.
 
-''Last update: 24. March 2013''
+''Last update: 8. April 2013''
 
 = Things that are not programs =
 
-* So far, 12 people have actively contributed in one way or another. 3 people are currently active.
+* So far, 13 people have actively contributed in one way or another. 5 people are currently active.
 * We have three vector logo candidates and three ASCII art mascot candidates.
 * We have a [http://dft.ba/-rsh home page].
 * We have an [https://en.wikipedia.org/wiki/Irc IRC channel] (chatroom): #redspider at irc.foonetic.net.
+* We have this wiki.
 
 = Usable programs =
 
@@ -21,7 +22,7 @@ As of yet five programs are directly available for use when you [[getting starte
 
 This is the installation script, which creates a few additional folders within the [[RED_SPIDER_ROOT|project root]], copies some files and makes some additions to the user configuration. These steps enable the operation of rsshell (see below). Together, setup.py and rsshell make up most of the infrastructure of the project.
 
-Currently setup.py can only "install" Python scripts because there hasn't been a need yet for installing other languages. Big changes are planned which should make the installation procedure a lot more general (see section "Plans" below).
+Currently setup.py can only "install" interpreted scripts because there hasn't been a need yet for installing compiled languages. Big changes are planned which should make the installation procedure a lot more general (see section "Plans" below).
 
 == rsshell ==
 
@@ -34,6 +35,8 @@ rsshell itself can always be run regardless of your working directory, thanks to
 == xkcd-fetch ==
 
 As the name suggests, this command fetches [http://xkcd.com xkcd] comics with their metadata from the web and caches them on your hard drive. It can also print the metadata for a given comic in your [https://en.wikipedia.org/wiki/Terminal_emulator terminal]. Note that the program will wait for input (and may hence seem to run forever if you don't enter anything) unless you pass the -n flag. Run <code>xkcd-fetch -h</code> for a short manual.
+
+xkcd-fetch is also work in progress; see the [https://github.com/the-xkcd-community/the-red-spider-project/issues/milestones?with_issues=yes milestone] "Overhaul xkcd-fetch".
 
 == xkcd-search ==
 
@@ -59,7 +62,7 @@ Branch: [https://github.com/zed0/the-red-spider-project/tree/advbrowser zed0/adv
 
 == level_up ==
 Calculates your RPG-style "level" in a programming language based on the number of lines of code you've written. <br />
-You can help by running the test suite: see [https://github.com/the-xkcd-community/the-red-spider-project/issues/14 issue 14] and [http://forums.xkcd.com/viewtopic.php?p=3300033#p3300033 this forum post]. <br />
+After a period of dormancy this command has been making steady progress towards a merge over the past two weeks. <br />
 Branch: [https://github.com/ahammel/hacking-project/tree/master ahammel/master].
 
 == rtext ==
@@ -79,21 +82,27 @@ Branch: [https://github.com/BRNMan/the-red-spider-project/tree/master BRNMan/mas
 
 == spider-life ==
 The "Game of Spiders", a [https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life Conway's Game of Life] clone that offers two species (colors) instead of one and that lets you pick from several universe [https://en.wikipedia.org/wiki/Topology topologies]. See [http://forums.xkcd.com/viewtopic.php?p=3288479#p3288479 this post] and [http://forums.xkcd.com/viewtopic.php?p=3290434#p3290434 this post] for more information. <br />
-Pushed recently, it currently only works under Windows. <br />
-Branch: [https://github.com/xen-0/the-red-spider-project/tree/game-of-spiders xen-0/game-of-spiders].
+Pushed recently and still under active development, it currently only works under Windows. <br />
+Branch: [https://github.com/xen-0/the-red-spider-project/tree/game-of-spiders xen-0/game-of-spiders]. <br />
+Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/24 #24].
 
+== summon ==
+A very simple command for "summoning" files, which wraps the OS' builtin command for opening files from the command line in their default associated program. Needs testing on Linux and Windows. <br />
+Pull request: [https://github.com/the-xkcd-community/the-red-spider-project/pull/30 #30].
 
-= Plans =
+= Plans and ideas =
 
 Several participants have expressed intentions to work on various aspects of the project. The list below is not meant to be exhaustive.
 
-* Develop a proper build system based on [https://en.wikipedia.org/wiki/CMake CMake], in order to use it as a backend for [[setup.py]]. (jgonggrijp, help appreciated)
-* Make setup.py create configuration files for use with [[rsshell]]. This should add a lot of flexibility and open up new possibilities. (jgonggrijp)
-* Overhaul xkcd-fetch to make it more consistent. (FireRogue)
-* Create an overarching RPG that combines existing games such as advshell and level_up. (FireRogue, help appreciated)
+* Develop a proper build system based on [https://en.wikipedia.org/wiki/CMake CMake], in order to use it as a backend for [[setup.py]]. See issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/33 #33] and the associated milestone.
+* Make setup.py create configuration files for use with [[rsshell]]. This should add a lot of flexibility and open up new possibilities. See issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/31 #31].
+* Create an "explains" a given topic based on what's available in the <code>doc</code> directory. See issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/28 #28] and the associated milestone.
+* Create an RPG-style variant of rsshell that communicates with existing games such as advshell and level_up. (FireRogue, still orienting)
 
 
 = See also =
 
 * [[Getting involved]]
+* [[Issues and milestones]]
 * [[Project directory overview]]
+* [[List of free ideas]]
