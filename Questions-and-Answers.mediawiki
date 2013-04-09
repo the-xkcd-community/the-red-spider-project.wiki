@@ -4,7 +4,7 @@ Yes, please join us! We need you!
 
 = Where can I start? =
 
-See [[Getting started]] and [[Getting involved]].
+See [[Getting started]], [[Getting involved]] and the [http://dft.ba/-rsis issue tracker].
 
 = I'm not very skilled in programming yet, does that matter? =
 
@@ -87,7 +87,7 @@ Yes, because it's kind of worrying if a project goes dormant for too long. You c
 
 = How did this start? =
 
-Like anything, with an idea and people that were motivated to do it.
+Like anything, with an idea and people that were motivated to do it. For a detailed history, check out the [http://dft.ba/-rst forum thread].
 
 = Who's boss? =
 
