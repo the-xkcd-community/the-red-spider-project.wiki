@@ -1,6 +1,6 @@
 This page outlines the current state of the Red Spider Project.
 
-''Last update: 8. April 2013''
+''Last update: 9. April 2013''
 
 = Things that are not programs =
 
@@ -53,12 +53,12 @@ The following commands were pushed to GitHub but haven't been [[Branching|merged
 
 == advshell ==
 An adventure shell, letting you explore the file system as if you were playing a [https://en.wikipedia.org/wiki/Text_adventure text adventure]. <br />
-This program is waiting to be taken over. <br />
-Branch: [https://github.com/zed0/the-red-spider-project/tree/advbrowser zed0/advbrowser].
+Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/37 #37].
 
 == advbrowser ==
 Also an adventure game, but browsing the web instead. <br />
-Branch: [https://github.com/zed0/the-red-spider-project/tree/advbrowser zed0/advbrowser].
+Branch: [https://github.com/zed0/the-red-spider-project/tree/advbrowser zed0/advbrowser]. <br />
+Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/36 #36].
 
 == level_up ==
 Calculates your RPG-style "level" in a programming language based on the number of lines of code you've written. <br />
