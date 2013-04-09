@@ -17,6 +17,7 @@
 * A command that lists all available commands (see issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/29 #29]).
 * A command that can parse and edit the <code>~/.profile</code> on unixy systems (see issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/32 #32]).
 * A command that rebuilds and reinstalls the commands that have been changed in the latest git checkout (see issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/34 #34]).
+* Convenience commands for common workflow Git actions: see issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/35 #35].
 
 = See also =
 
