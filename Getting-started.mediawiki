@@ -2,7 +2,7 @@
 
 You need to have a very basic understanding of your [https://en.wikipedia.org/wiki/Terminal_emulator terminal emulator] (command prompt in Windows). If you don't have that yet, it is recommended that you look for a quick tutorial on the internet before proceeding. Most essential is that you know how to navigate around your filesystem.
 
-In addition to some basic terminal skills, you need to have [http://python.org/download/ Python 2.7] installed.
+In addition to some basic terminal skills, you need to have [http://python.org/download/ Python 2.7] installed. Check [https://github.com/the-xkcd-community/the-red-spider-project/blob/master/Dependencies.md Dependencies.md] for other dependencies.
 
 = Obtaining a copy of the project =
 
@@ -22,7 +22,7 @@ If you haven't done so before, [http://gitimmersion.com/index.html install and l
 
  ./setup.py
 
-(without the <code>./</code> on Windows). The installation program will explain itself. Literally!
+(the <code>./</code> is optional on Windows). The installation program will explain itself. Literally!
 
 '''NOTE''': After running the installer you might or might not be able to run [[rsshell]] yet; if not, try whether it works in a new terminal window, or log off from your computer and log back in.
 
