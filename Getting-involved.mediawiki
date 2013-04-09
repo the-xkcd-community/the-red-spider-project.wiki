@@ -47,6 +47,6 @@ Somebody pushed a branch with a half-finished program to their fork... a year ag
 
 = Set a milestone =
 
-If you're working towards a concrete goal and you envision multiple concrete steps that need to be taken in order to reach that goal and a progress bar would seem appropriate, that calls for a milestone. This might for example be the case when you work on a relatively big plan. See [[Issues and milestones]].
+If you're working towards a concrete goal and you envision multiple concrete steps that need to be taken in order to reach that goal and a progress bar would seem appropriate, that calls for a milestone. This might for example be the case when you work on a relatively big plan. Only operators can create milestones, but if you're not an operator you can always write a description and ask an operator to create it for you. See [[Issues and milestones]].
 
 Warning: a big plan without all such concreteness can be very hard and take very long to complete. Try to do such things one piece at a time.
