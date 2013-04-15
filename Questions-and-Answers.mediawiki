@@ -29,6 +29,10 @@ For a more elaborate version of these instructions, read [[Getting started]], [[
 
 Read [[Getting involved]] and follow the instructions. If your program has few source files, add them to <code>$RED_SPIDER_ROOT/src</code> and push the changes to your fork. If there are many source files, put them in their own subdirectory. If you need help integrating your stuff with the rest of the project, post an [http://dft.ba/-rsis issue]. See also [[Issues and milestones]].
 
+= Can I contribute something that isn't related to xkcd? =
+
+Sure thing! When we say "xkcd and coding combined" we mean the "xkcd feel" (whatever you consider that to be) rather than specifically the xkcd comics. Above all, this is about having fun and sharing it, not about how you do it.
+
 = Can I contribute in a language other than Python? =
 
 Sure! Currently all code on the master branch is written in Python, but that's pure coincidence. This seems to be reason for GitHub to declare us a Python project, but you should ignore that. Any portable language that is available free of charge (legally!) is welcome.
