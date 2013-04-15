@@ -2,7 +2,7 @@ There are various ways in which you can find information about the project and g
 
 * The homepage (shortened URL: http://dft.ba/-rsh ). It provides a quick impression of the project, download links and pointers to the other spots.
 * The forum thread (shortened URL to opening post: http://dft.ba/-rst ). Here you can dig in our historical archives, introduce yourself, ask questions, coin ideas, or find announcements.
-* The [https://en.wikipedia.org/wiki/Internet_Relay_Chat IRC channel]: #redspider at irc.foonetic.net. Also known as a chatroom. Currently it lacks critical mass, sometimes you might find it empty. Please go here as often as you can, the more people the merrier.
+* The IRC channel: [irc://irc.foonetic.net/redspider #redspider at foonetic.net]. Also known as a chatroom. Currently it lacks critical mass, sometimes you might find it empty. Please go here as often as you can, the more people the merrier.
 * The GitHub repository (shortened URL: http://dft.ba/-rsrr ). It contains our sourcecode. From this page you can also reach:
 ** The Readme file (if you just scroll down). It serves as offline documentation for those who download the source and as a way to comply with the common practice on GitHub.
 ** The [https://github.com/the-xkcd-community/the-red-spider-project/network Network] tab (shortened ULR: http://dft.ba/-rsnw ), which will show you a lovely graph of who did what when.
