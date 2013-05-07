@@ -1,6 +1,6 @@
 This page outlines the current state of the Red Spider Project.
 
-''Last update: 28. April 2013''
+''Last update: 8. May 2013''
 
 = Things that are not programs =
 
