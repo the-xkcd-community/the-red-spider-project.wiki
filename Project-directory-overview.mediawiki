@@ -102,9 +102,9 @@ xkcd comics database managed by xkcd-fetch.
 
 == Flat directory versus hierarchical subdirectories ==
 
-<code>/bin</code>, <code>/doc</code> (see [https://github.com/the-xkcd-community/the-red-spider-project/issues/28 #28]), <code>/extbin</code> and <code>/lib</code> should be entirely flat, because their contents may be queried directly by software based on just a single word.
+<code>/bin</code>, <code>/doc</code> (see [https://github.com/the-xkcd-community/the-red-spider-project/issues/28 #28]), <code>/extbin</code> and <code>/lib</code> should be entirely flat, because their contents may be queried directly by software based on just a single word. Exception for <code>/lib</code>: Python packages and similar constructions in other languages.
 
-<code>/config</code>, <code>/include</code> and <code>/src</code> should be mostly flat, but a dedicated subdirectory is warranted if many files are associated with the same program or library. What constitutes "many" is subjective and disagreement is possible. Discuss if necessary.
+<code>/config</code>, <code>/include</code>,  and <code>/src</code> should be mostly flat, but a dedicated subdirectory is warranted if many files are associated with the same program or library. What constitutes "many" is subjective and disagreement is possible. Discuss if necessary.
 
 In <code>/test</code> and <code>/work</code> every program or library should have its own dedicated subdirectory. Contrary to the previous category, dedicated subdirectories are really necessary in these directories to keep things tidy and accessible to the user.
 
