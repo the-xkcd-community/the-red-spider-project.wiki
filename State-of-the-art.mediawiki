@@ -12,7 +12,7 @@ This page outlines the current state of the Red Spider Project.
 
 = Usable programs =
 
-As of yet five programs are directly available for use when you [[getting started|get started]]:
+As of yet six programs are directly available for use when you [[getting started|get started]]:
 
 == setup.py ==
 
@@ -88,7 +88,7 @@ Branch: [https://github.com/xen-0/the-red-spider-project/tree/game-of-spiders xe
 Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/24 #24].
 
 == summon ==
-A very simple command for "summoning" files, which wraps the OS' builtin command for opening files from the command line in their default associated program. Needs testing on Linux and Windows. <br />
+A very simple command for "summoning" files, which wraps the OS' builtin command for opening files from the command line in their default associated program. Needs testing on Windows. <br />
 Pull request: [https://github.com/the-xkcd-community/the-red-spider-project/pull/30 #30].
 
 = Plans and ideas =
