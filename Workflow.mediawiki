@@ -1,5 +1,3 @@
-''The Readme file provides a slightly different version of the workflow. This page is more up-to-date and provides more information, so you should adhere to the version of this page instead. The Readme file will be updated sometime soon-ish.''
-
 By now you should have read [[Getting started]] and the introduction of [[Getting involved]]; you should already have [https://help.github.com/articles/fork-a-repo forked and cloned] this repository and you should be watching it (don't "unwatch" it as the GitHub tutorial suggests!).
 
 As you read through the page, you'll find that '''branches''' and '''issues''' are mentioned very often. For a visual illustration of our branches, open the [http://dft.ba/-rsnw network graph]; for concrete examples of issues, open the [http://dft.ba/-rsis issue tracker]. Keep those pages within mousereach while you read this page, just in case you'll want to have a look at them.
@@ -150,7 +148,7 @@ By "collaboration", we here mean "two or more people working on the same topic b
 
 The advantage of approach 2 is that it is more direct than approach 1 and that no single person has the responsibility to keep everything together. The disadvantage is that it doesn't work very well when activity is high or when many collaborators are involved. Approach 1 also offers more redundancy and doesn't require anyone to set up special permissions for their public fork.
 
-Apart from the technical details with regard to branching, you'll have to agree with your collaborators on who does what. You may want to create a milestone (or request that it be made); see the [https://github.com/the-xkcd-community/the-red-spider-project/issues/milestones milestone list] for examples. Your workflow remains the same otherwise.
+Apart from the technical details with regard to branching, you'll have to agree with your collaborators on who does what. You may want to create a milestone (or request that it be made); see the [https://github.com/the-xkcd-community/the-red-spider-project/issues/milestones milestone list] for examples. Your personal workflow remains the same otherwise.
 
 = The collective workflow =
 
