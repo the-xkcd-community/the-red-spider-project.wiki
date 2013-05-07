@@ -43,5 +43,5 @@ Speaking of which: if you see a way in which a page could be improved, please do
 = Sources that you can use =
 
 * The [http://dft.ba/-rst forum thread] holds a lot of information, but you need to collect and organise it all by yourself.
-* The [http://dft.ba/-rsrr Readme] is a bit outdated at this time, but it contains information that isn't in the wiki yet.
 * Your own experience with the project.
+* Knowledge of common practice on GitHub, if you have it.
