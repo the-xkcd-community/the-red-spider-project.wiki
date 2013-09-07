@@ -3,7 +3,6 @@
 * A program that returns a random xkcd comic number on exit (note: this could replace some of the functionality of [[State of the art#xkcd-fetch|xkcd-fetch]]).
 * A text adventure that involves raptors, red spiders and/or submarines (note: several variants of this idea are in various stages of development, including an [[state of the art#advshell|adventure shell]] and an [[state of the art#advbrowser|adventure browser]]).
 * A text stream processor that takes TeX formulas as input and outputs LaTeX typesetting code, with the same formulas but with hearts substituted for random parts of the original formulas.
-* A program that uses Gödel numbering to convert numbers into mathematical formulas, or vice versa.
 * A compiler wrapper that warns you about segfaults (like in xkcd [http://xkcd.com/371/ #371]).
 * A program that generates a love formula for a given xkcd comic number (see what I did there)?
 * The obligatory esoteric language
