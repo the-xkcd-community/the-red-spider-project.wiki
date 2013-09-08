@@ -20,6 +20,7 @@
 * [http://www.dangermouse.net/esoteric/petrovich.html Petrovich].
 * A six-legged ASCII spider for printing on the terminal (see [http://forums.xkcd.com/viewtopic.php?p=3285874#p3285874 here] and onwards).
 * A [https://code.google.com/p/gource/ Gource] visualisation of our repository activity.
+* A chatbot for our IRC channel.
 
 = See also =
 
