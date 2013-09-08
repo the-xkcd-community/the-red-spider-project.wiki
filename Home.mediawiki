@@ -10,8 +10,9 @@ Primers:
 * [[Getting started]]
 * [[Getting involved]]
 * [[State of the art]]
-* [[Communication channels]]
+* [[Questions and Answers]]
 * [[List of free ideas]]
+* [[Communication channels]]
 
 Guidelines:
 
@@ -31,6 +32,5 @@ Structure of the project and inner mechanics:
 Other:
 
 * [[Our philosophy]]
-* [[Questions and Answers]]
 * [https://github.com/the-xkcd-community/the-red-spider-project/wiki/_pages Alphabetical list of wiki pages]
 * [https://github.com/the-xkcd-community/the-red-spider-project/blob/master/Readme.md Readme], [https://github.com/the-xkcd-community/the-red-spider-project/blob/master/Dependencies.md Dependencies] and [https://github.com/the-xkcd-community/the-red-spider-project/blob/master/Platforms.md Platforms]
