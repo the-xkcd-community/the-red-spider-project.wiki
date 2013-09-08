@@ -104,6 +104,7 @@ This program returns a random number that was determined with a fair dice roll, 
 
 == creto ==
 A convenience command for hackers that automatically deals with the boilerplate needed to start a new topic branch. This command is still in its infancy.<br />
+Request issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/35 #35]. <br />
 Branch: [https://github.com/JonETMeans/the-red-spider-project/tree/creto JonETMeans/creto]. <br />
 Pull request: [https://github.com/the-xkcd-community/the-red-spider-project/pull/42 #42].
 
