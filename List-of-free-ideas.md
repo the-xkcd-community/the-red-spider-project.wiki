@@ -13,7 +13,6 @@
 * A board game with xkcd characters (i.e., chess with the set being xkcd characters or Mahjong).
 * A version of Conway's Game of Life with multiplying red spiders of grids (note: [https://github.com/xen-0/the-red-spider-project/tree/game-of-spiders xen-0] is currently working on another game of life variant).
 * A command that displays documentation for a specific topic on request (see issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/28 #28]).
-* A command that lists all available commands (see issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/29 #29]).
 * A command that can parse and edit the <code>~/.profile</code> on unixy systems (see issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/32 #32]).
 * A command that rebuilds and reinstalls the commands that have been changed in the latest git checkout (see issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/34 #34]).
 * Convenience commands for common workflow Git actions: see issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/35 #35].
