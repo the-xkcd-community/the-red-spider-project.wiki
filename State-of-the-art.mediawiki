@@ -1,10 +1,10 @@
 This page outlines the current state of the Red Spider Project.
 
-''Last update: 8. September 2013''
+''Last update: 17. October 2013''
 
 = Things that are not programs =
 
-* So far, 16 people have actively contributed in one way or another.
+* So far, 17 people have actively contributed in one way or another.
 * We have a vectorized logo and three ASCII art mascot candidates.
 * We have a [http://dft.ba/-rsh home page].
 * We have an [https://en.wikipedia.org/wiki/Irc IRC channel] (chatroom): #redspider at irc.foonetic.net.
@@ -12,7 +12,7 @@ This page outlines the current state of the Red Spider Project.
 
 = Usable programs =
 
-As of yet nine programs are directly available for use when you [[getting started|get started]]:
+These programs are directly available for use when you [[getting started|get started]]:
 
 == setup.py ==
 
@@ -31,6 +31,16 @@ Currently setup.py can only "install" interpreted scripts because there hasn't b
 Initially known as "the first command", this [https://en.wikipedia.org/wiki/Command-line_interface shell] wrapper creates a suitable [https://en.wikipedia.org/wiki/Environment_(computing) environment] for other Red Spider software to operate in. Inside rsshell you can run any installed Red Spider command by just typing its name. The environment that rsshell creates ensures that the programs can find all their stuff even if your [https://en.wikipedia.org/wiki/Working_directory working directory] happens to be at the other end of the filesystem.
 
 rsshell itself can always be run regardless of your working directory, thanks to setup.py.
+
+== rshelp ==
+
+Without arguments, this command gives you a list of available commands. This list is also shown when you start rsshell. With an argument it will look for corresponding documentation, first in /doc (see [[Project directory overview]]) and then in an internal list of commands that can print their own documentation. So you can do the following:
+
+<pre>rshelp rshelp      # explains rshelp, taken from /doc
+rshelp xkcd-fetch  # explains xkcd-fetch, produced by running xkcd-fetch -h
+rshelp json-parse  # tells you that there is no documentation available</pre>
+
+You can document anything you want by placing a file about it in /doc, not just commands. So for example if you place a file named <code>beer.txt</code> in /doc, <code>rshelp beer</code> will reproduce what you've written about beer.
 
 == xkcd-fetch ==
 
@@ -62,7 +72,11 @@ A fun command that displays random quotes from the xkcd IRC channel. It manages 
 
 == godel ==
 
-Applies Gödel numbering to translate numbers into formulas and vice versa. Call without arguments for an explanation. As of yet it seems to have a bug; see issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/45 #45].
+Applies Gödel numbering to translate numbers into formulas and vice versa. Call without arguments for an explanation.
+
+== random-number ==
+
+This program returns a random number that was determined with a fair dice roll, like in [http://xkcd.com/221/ comic 221]. There's not much to explain about this command.
 
 
 = Work in progress =
@@ -80,33 +94,39 @@ Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/iss
 
 == rtext ==
 A [https://en.wikipedia.org/wiki/Markov_chain Markov chain] random text generator. <br />
-Branch: [https://github.com/ovvy/the-red-spider-project/tree/rtext ovvy/rtext].
+Branch: [https://github.com/ovvy/the-red-spider-project/tree/rtext ovvy/rtext]. <br />
+Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/49 #49].
 
 == rascii ==
 An [https://en.wikipedia.org/wiki/ASCII_art ASCII art] generator that takes a random image from a given directory. <br />
-Branch: [https://github.com/ovvy/the-red-spider-project/tree/rascii ovvy/rascii].
+Branch: [https://github.com/ovvy/the-red-spider-project/tree/rascii ovvy/rascii]. <br />
+Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/49 #49].
 
 == xkcd-windows-wallpaper ==
 Changes the [https://en.wikipedia.org/wiki/Computer_wallpaper wallpaper] to an xkcd comic of your choosing under Windows.
 
 The first challenge is to add instructions so that other people can build the application using just the source from GitHub. The next challenge is to have it automatically installed by [[setup.py]] (only on Windows). In addition it would be nice if the app could rely on the database of xkcd-fetch (see above). The final challenge is to make it work on Mac OS X and Linux as well.
 
-Branch: [https://github.com/BRNMan/the-red-spider-project/tree/master BRNMan/master].
+Branch: [https://github.com/BRNMan/the-red-spider-project/tree/master BRNMan/master]. <br />
+Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/50 #50].
 
 == spider-life ==
 The "Game of Spiders", a [https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life Conway's Game of Life] clone that offers two species (colors) instead of one and that lets you pick from several universe [https://en.wikipedia.org/wiki/Topology topologies]. See [http://forums.xkcd.com/viewtopic.php?p=3288479#p3288479 this post] and [http://forums.xkcd.com/viewtopic.php?p=3290434#p3290434 this post] for more information. <br />
-Pushed recently and still under active development, it currently only works under Windows. <br />
+It currently only works under Windows. <br />
 Branch: [https://github.com/xen-0/the-red-spider-project/tree/game-of-spiders xen-0/game-of-spiders]. <br />
 Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/24 #24].
 
-== random-number ==
-This program returns a random number that was determined with a fair dice roll, like in [http://xkcd.com/221/ comic 221]. The program is ready but not merged yet; see the [https://github.com/the-xkcd-community/the-red-spider-project/pull/41 pull request].
-
-== creto ==
+== git-creto ==
 A convenience command for hackers that automatically deals with the boilerplate needed to start a new topic branch. This command is still in its infancy.<br />
 Request issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/35 #35]. <br />
 Branch: [https://github.com/JonETMeans/the-red-spider-project/tree/creto JonETMeans/creto]. <br />
-Pull request: [https://github.com/the-xkcd-community/the-red-spider-project/pull/42 #42].
+Pull request: [https://github.com/the-xkcd-community/the-red-spider-project/pull/42 #42]. <br />
+Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/51 #51].
+
+== raptors ==
+A humorous text game where you are challenged to survive the raptor apocalypse. Development only just started out.<br />
+Branch: [https://github.com/WesleyAC/the-red-spider-project/tree/raptorgame WesleyAC/raptorgame].
+
 
 = Plans and ideas =
 
@@ -114,7 +134,6 @@ Several participants have expressed intentions to work on various aspects of the
 
 * Develop a proper build system based on [https://en.wikipedia.org/wiki/CMake CMake], in order to use it as a backend for [[setup.py]]. See issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/33 #33] and the associated milestone.
 * Make setup.py create configuration files for use with [[rsshell]]. This should add a lot of flexibility and open up new possibilities. See issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/31 #31].
-* Create an "explain" command that provides documentation for a given topic based on what's available in the <code>doc</code> directory. See issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/28 #28] and the associated milestone.
 * Create an RPG-style variant of rsshell that communicates with existing games such as advshell and level_up. (FireRogue, still orienting)
 
 
