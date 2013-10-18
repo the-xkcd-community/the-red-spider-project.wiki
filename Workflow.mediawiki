@@ -100,6 +100,10 @@ Alternatively, you may just abandon the experimental branch if it doesn't work o
 
 It could go the other way round as well. If you decide that you like your work on <code>spaghettimonster-coolexperiment</code> and that it obviates <code>spaghettimonster-refactor</code>, you can abandon the latter and work towards a pull request for <code>spaghettimonster-coolexperiment</code> instead.
 
+== Document ==
+
+Make sure that people can use your stuff without needing to understand how it works. Preferably your program should have a short usage message which is displayed when you run it with the <code>-h</code> flag, and a longer explanation in a <code>.txt</code> file in <code>$RED_SPIDER_ROOT/doc</code>. If your program considers <code>-h</code> and <code>--help</code> to be different things (it doesn't if you use Python's <code>argparse</code>) then <code>--help</code> should preferably just print the file in <code>/doc</code>. If you wrote a library, definitely explain it with a file in <code>/doc</code>. The files in <code>/doc</code> are usually displayed by [[rshelp]]. You can write anything you want in your documentation files; make it funny if you like.
+
 == Update the markdown files ==
 
 Depending on what you've done, you may need to update Readme.md or Dependencies.md. For example, if you're the first to contribute a Haskell program, you'll have to add Haskell to the list of programming languages in Dependencies.md.
