@@ -76,6 +76,13 @@ Make sure to
 
 See the [http://dft.ba/-rsis issue list] for examples.
 
+== Use the Red Spider environment ==
+
+If your program is run from within [[rsshell]] (which it should be, in most cases), then you have a convenient environment at your disposal that you should use to your advantage. In particular, you can
+* call other Red Spider commands by their names, without needing to specify where they are;
+* use Red Spider headers and libraries (such as <code>xkcd-fetch</code> and <code>level_up</code>) without needing to specify where they are;
+* obtain the [[RED_SPIDER_ROOT|path to the project root directory]] without needing to figure out where it is by yourself.
+
 == Get your program to be installed ==
 
 If you don't do anything, your source files will just sit in the <code>src</code> directory. Users who run [[rsshell]] and who don't actively seek out the source files -- as they're not aware that there's hidden treasure in there -- will not automagically be able to run them by just typing <code>spaghettimonster</code>.<br />
