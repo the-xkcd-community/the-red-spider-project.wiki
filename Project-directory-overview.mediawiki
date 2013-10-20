@@ -40,7 +40,7 @@ The installation script.
 
 == /doc ==
 
-Documentation. It need not be documentation for a command, you can document anything you want. One topic per file. Plain text, Markdown or HTML preferred but not required.
+Documentation. It need not be documentation for a command, you can document anything you want. One topic per file. Currently only plain text is supported.
 
 == /include ==
 
