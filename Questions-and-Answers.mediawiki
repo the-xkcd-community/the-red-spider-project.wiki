@@ -99,4 +99,4 @@ Like anything, with an idea and people that were motivated to do it. For a detai
 
 = Who's boss? =
 
-'''You''' decide what you do, when and how. Apart from that the project is basically subject to anarchy. At present only four people have the power to grant [[Workflow#pull-request|pull requests]], but rest assured that they'll never let their personal interests stand in the way of those of the project. Check [[Minimal requirements]] and [[Our philosophy]].
+'''You''' decide what you do, when and how. Apart from that the project is basically subject to anarchy. At present only five people have the power to grant [[Workflow#pull-request|pull requests]], but rest assured that they'll never let their personal interests stand in the way of those of the project. Check [[Minimal requirements]] and [[Our philosophy]].
