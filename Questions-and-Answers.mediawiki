@@ -4,7 +4,7 @@ Yes, please join us! We need you!
 
 = Where can I start? =
 
-See [[Getting started]], [[Getting involved]] and the [http://dft.ba/-rsis issue tracker].
+See [[Getting started]], [[Getting involved]], the [[List of free ideas]] and the [http://dft.ba/-rsis issue tracker].
 
 = I'm not very skilled in programming yet, does that matter? =
 
