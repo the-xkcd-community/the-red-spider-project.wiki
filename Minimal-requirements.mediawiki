@@ -68,4 +68,5 @@ note that you should still document how to install your program.
 
 * A contribution should be usable but it doesn't need to be ''useful''.
 * A contribution doesn't need to be big; it's fine to do a pull request for something very small.
+* A contribution doesn't need to be ''high quality'' (though quality-improving work is always very welcome).
 * A program doesn't need to be feature-complete in order to have it pulled.
