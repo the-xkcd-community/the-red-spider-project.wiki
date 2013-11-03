@@ -56,7 +56,7 @@ This command uses the cache from xkcd-fetch to search for xkcd comics that match
 
 == json-parse ==
 
-This appears to be a tool for quickly inspecting a [https://en.wikipedia.org/wiki/JSON JSON] file from the command line without needing to open the file. Unfortunately it's undocumented.
+This is a tool for quickly inspecting [https://en.wikipedia.org/wiki/JSON JSON] data from the command line. It's a bit technical but can be very useful. Run <code>rshelp json-parse</code> for an explanation.
 
 == level_up ==
 
