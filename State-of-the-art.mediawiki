@@ -1,16 +1,18 @@
-This page outlines the current state of the Red Spider Project.
+This page outlines the state of the Red Spider Project at the time of the last update. Check out the [http://dft.ba/-rsnw network graph] for a complete visual summary of all recent commits and the [http://dft.ba/-rsis issue list] for a complete overview of all unresolved issues.
 
-''Last update: 17. October 2013''
+''Last update: 3. November 2013''
 
-= Things that are not programs =
+= Community and infrastructure =
 
-* So far, 17 people have actively contributed in one way or another.
-* We have a vectorized logo and three ASCII art mascot candidates.
-* We have a [http://dft.ba/-rsh home page].
-* We have an [https://en.wikipedia.org/wiki/Irc IRC channel] (chatroom): #redspider at irc.foonetic.net.
-* We have this wiki.
+Since the start of the project, about 17 people have contributed in one way or another. More than twice that many people have expressed interest, for example by [https://github.com/the-xkcd-community/the-red-spider-project/network/members forking] the project or by posting to our [http://dft.ba/-rst forum thread]. During busy periods, like now, five or more people may be actively contributing at the same time.
 
-= Usable programs =
+Apart from code, project members have created and maintained documentation (including this wiki), artwork, i.e. our logo and thee candidates for an ASCII art mascot, and the IRC channel. The forum thread is also still available as a communication channel.
+
+Our infrastructure partly consists of GitHub and partly of our own code. GitHub provides the source code management, the issue tracker and the wiki. Our own programs (in particular setup.py, rsshell and rshelp) take care of configuration, installation, online documentation and of course the Red Spider enviroment itself.
+
+There is still enough room for improvement in our documentation and infrastructure.
+
+= User programs =
 
 These programs are directly available for use when you [[getting started|get started]]:
 
@@ -28,7 +30,7 @@ Currently setup.py can only "install" interpreted scripts because there hasn't b
 
 ''Main article: [[rsshell]]''
 
-Initially known as "the first command", this [https://en.wikipedia.org/wiki/Command-line_interface shell] wrapper creates a suitable [https://en.wikipedia.org/wiki/Environment_(computing) environment] for other Red Spider software to operate in. Inside rsshell you can run any installed Red Spider command by just typing its name. The environment that rsshell creates ensures that the programs can find all their stuff even if your [https://en.wikipedia.org/wiki/Working_directory working directory] happens to be at the other end of the filesystem.
+Initially known as "the first command", this [https://en.wikipedia.org/wiki/Command-line_interface shell] wrapper creates a suitable [https://en.wikipedia.org/wiki/Environment_(computing) environment] for other Red Spider software to operate in. Inside rsshell you can run any installed Red Spider command by just typing its name. The environment that rsshell creates ensures that the programs can find all their stuff even if your [https://en.wikipedia.org/wiki/Working_directory working directory] happens to be at the other end of the filesystem. In other words, this is your portal into the "Red Spider world".
 
 rsshell itself can always be run regardless of your working directory, thanks to setup.py.
 
@@ -92,12 +94,14 @@ Also an adventure game, but browsing the web instead. <br />
 Branch: [https://github.com/zed0/the-red-spider-project/tree/advbrowser zed0/advbrowser]. <br />
 Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/36 #36].
 
-== rtext ==
+== randomtext ==
 A [https://en.wikipedia.org/wiki/Markov_chain Markov chain] random text generator. <br />
-Branch: [https://github.com/ovvy/the-red-spider-project/tree/rtext ovvy/rtext]. <br />
-Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/49 #49].
+Old branch: [https://github.com/ovvy/the-red-spider-project/tree/rtext ovvy/rtext]. <br />
+Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/49 #49]. <br />
+New branch: [https://github.com/jgonggrijp/the-red-spider-project/tree/rtext jgonggrijp/rtext]. <br />
+Request to pull new branch into old branch: [https://github.com/ovvy/the-red-spider-project/pull/1 ovvy/#1].
 
-== rascii ==
+== randomascii ==
 An [https://en.wikipedia.org/wiki/ASCII_art ASCII art] generator that takes a random image from a given directory. <br />
 Branch: [https://github.com/ovvy/the-red-spider-project/tree/rascii ovvy/rascii]. <br />
 Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/49 #49].
@@ -126,6 +130,11 @@ Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issu
 == raptors ==
 A humorous text game where you are challenged to survive the raptor apocalypse. Development only just started out.<br />
 Branch: [https://github.com/WesleyAC/the-red-spider-project/tree/raptorgame WesleyAC/raptorgame].
+
+== Geico ==
+An insurance savings calculator directly inspired by [http://xkcd.com/42]. <br />
+Branch: [https://github.com/rytonbay/the-red-spider-project/tree/master rytonbay/master]. <br />
+Pull request: [https://github.com/the-xkcd-community/the-red-spider-project/pull/54 #54].
 
 
 = Plans and ideas =
