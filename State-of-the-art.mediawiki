@@ -1,6 +1,6 @@
 This page outlines the state of the Red Spider Project at the time of the last update. Check out the [http://dft.ba/-rsnw network graph] for a complete visual summary of all recent commits and the [http://dft.ba/-rsis issue list] for a complete overview of all unresolved issues.
 
-''Last update: 3. November 2013''
+''Last update: 4. November 2013''
 
 = Community and infrastructure =
 
@@ -96,10 +96,8 @@ Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/iss
 
 == randomtext ==
 A [https://en.wikipedia.org/wiki/Markov_chain Markov chain] random text generator. <br />
-Old branch: [https://github.com/ovvy/the-red-spider-project/tree/rtext ovvy/rtext]. <br />
-Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/49 #49]. <br />
-New branch: [https://github.com/jgonggrijp/the-red-spider-project/tree/rtext jgonggrijp/rtext]. <br />
-Request to pull new branch into old branch: [https://github.com/ovvy/the-red-spider-project/pull/1 ovvy/#1].
+Branch: [https://github.com/ovvy/the-red-spider-project/tree/rtext ovvy/rtext]. <br />
+Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/49 #49].
 
 == randomascii ==
 An [https://en.wikipedia.org/wiki/ASCII_art ASCII art] generator that takes a random image from a given directory. <br />
