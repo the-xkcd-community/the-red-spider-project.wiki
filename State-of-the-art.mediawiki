@@ -1,6 +1,4 @@
-This page outlines the state of the Red Spider Project at the time of the last update. Check out the [http://dft.ba/-rsnw network graph] for a complete visual summary of all recent commits and the [http://dft.ba/-rsis issue list] for a complete overview of all unresolved issues.
-
-''Last update: 4. November 2013''
+This page outlines the state of the Red Spider Project at the time of the last update (see bottom of page). Check out the [http://dft.ba/-rsnw network graph] for a complete visual summary of all recent commits and the [http://dft.ba/-rsis issue list] for a complete overview of all unresolved issues.
 
 = Community and infrastructure =
 
@@ -80,31 +78,53 @@ Applies Gödel numbering to translate numbers into formulas and vice versa. Call
 
 This program returns a random number that was determined with a fair dice roll, like in [http://xkcd.com/221/ comic 221]. There's not much to explain about this command.
 
+== Geico ==
+
+An insurance savings calculator directly inspired by [http://xkcd.com/42]. Run <code>rshelp Geico</code> for an explanation or just run the program to see what it does.
+
+
+= Libraries =
+
+Thanks to rsshell, our runtime libraries can reside in <code>lib/</code> while clients need not specify the path. So if you use one of these libraries you can just import or link it by name.
+
+== xkcd-fetch (Python 2) ==
+
+This library lets you import all comic database management functionality from the eponymous command. Because of the hyphen in the name you have to import it with a line like <code>xf = __</code><code>import</code><code>__('xkcd-fetch')</code> (the line is broken into pieces because of formatting issues but you can copy-paste it). For documentation of what's in there you can read the code in <code>src/xkcd-fetch.py</code>, or read <code>src/xkcd-search.py</code> for example usage.
+
+== level_up (Python 2, 3) ==
+
+You can use this library to build a game on top of the level_up RPG (or to cheat). Read <code>src/level_up.py</code> for fairly well-written documentation.
+
 
 = Work in progress =
 
 The following commands were pushed to GitHub but haven't been [[Branching|merged]] into master yet:
 
 == advshell ==
+
 An adventure shell, letting you explore the file system as if you were playing a [https://en.wikipedia.org/wiki/Text_adventure text adventure]. <br />
 Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/37 #37].
 
 == advbrowser ==
+
 Also an adventure game, but browsing the web instead. <br />
 Branch: [https://github.com/zed0/the-red-spider-project/tree/advbrowser zed0/advbrowser]. <br />
 Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/36 #36].
 
 == randomtext ==
+
 A [https://en.wikipedia.org/wiki/Markov_chain Markov chain] random text generator. <br />
 Branch: [https://github.com/ovvy/the-red-spider-project/tree/rtext ovvy/rtext]. <br />
 Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/49 #49].
 
 == randomascii ==
+
 An [https://en.wikipedia.org/wiki/ASCII_art ASCII art] generator that takes a random image from a given directory. <br />
 Branch: [https://github.com/ovvy/the-red-spider-project/tree/rascii ovvy/rascii]. <br />
 Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/49 #49].
 
 == xkcd-windows-wallpaper ==
+
 Changes the [https://en.wikipedia.org/wiki/Computer_wallpaper wallpaper] to an xkcd comic of your choosing under Windows.
 
 The first challenge is to add instructions so that other people can build the application using just the source from GitHub. The next challenge is to have it automatically installed by [[setup.py]] (only on Windows). In addition it would be nice if the app could rely on the database of xkcd-fetch (see above). The final challenge is to make it work on Mac OS X and Linux as well.
@@ -113,12 +133,14 @@ Branch: [https://github.com/BRNMan/the-red-spider-project/tree/master BRNMan/mas
 Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/50 #50].
 
 == spider-life ==
+
 The "Game of Spiders", a [https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life Conway's Game of Life] clone that offers two species (colors) instead of one and that lets you pick from several universe [https://en.wikipedia.org/wiki/Topology topologies]. See [http://forums.xkcd.com/viewtopic.php?p=3288479#p3288479 this post] and [http://forums.xkcd.com/viewtopic.php?p=3290434#p3290434 this post] for more information. <br />
 It currently only works under Windows. <br />
 Branch: [https://github.com/xen-0/the-red-spider-project/tree/game-of-spiders xen-0/game-of-spiders]. <br />
 Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/24 #24].
 
 == git-creto ==
+
 A convenience command for hackers that automatically deals with the boilerplate needed to start a new topic branch. This command is still in its infancy.<br />
 Request issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/35 #35]. <br />
 Branch: [https://github.com/JonETMeans/the-red-spider-project/tree/creto JonETMeans/creto]. <br />
@@ -126,13 +148,9 @@ Pull request: [https://github.com/the-xkcd-community/the-red-spider-project/pull
 Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/51 #51].
 
 == raptors ==
+
 A humorous text game where you are challenged to survive the raptor apocalypse. Development only just started out.<br />
 Branch: [https://github.com/WesleyAC/the-red-spider-project/tree/raptorgame WesleyAC/raptorgame].
-
-== Geico ==
-An insurance savings calculator directly inspired by [http://xkcd.com/42]. <br />
-Branch: [https://github.com/rytonbay/the-red-spider-project/tree/master rytonbay/master]. <br />
-Pull request: [https://github.com/the-xkcd-community/the-red-spider-project/pull/54 #54].
 
 
 = Plans and ideas =
