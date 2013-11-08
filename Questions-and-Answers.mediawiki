@@ -97,6 +97,10 @@ Yes, because it's kind of worrying if a project goes dormant for too long. You c
 
 Like anything, with an idea and people that were motivated to do it. For a detailed history, check out the [http://dft.ba/-rst forum thread].
 
+= What's with the name "the-xkcd-community"? =
+
+Actually our organization account started with the name "xkcd", but we quickly realised that would be too pretentious so it was changed to the current name (see also [[#How_did_this_start?|How did this start?]], directly above). It may still seem a bit pretentious to suggest that we are ''the'' xkcd community, but we know we aren't the only one and it's complicated to change it now, so please bear with us. If you think your repo would fit under the same organization account, this can be discussed.
+
 = Who's boss? =
 
 '''You''' decide what you do, when and how. Apart from that the project is basically subject to anarchy. At present only five people have the power to grant [[Workflow#pull-request|pull requests]], but rest assured that they'll never let their personal interests stand in the way of those of the project. Check [[Minimal requirements]] and [[Our philosophy]].
