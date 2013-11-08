@@ -99,7 +99,7 @@ Like anything, with an idea and people that were motivated to do it. For a detai
 
 = What's with the name "the-xkcd-community"? =
 
-Actually our organization account started with the name "xkcd", but we quickly realised that would be too pretentious so it was changed to the current name (see also [[#How_did_this_start?|How did this start?]], directly above). It may still seem a bit pretentious to suggest that we are ''the'' xkcd community, but we know we aren't the only one and it's complicated to change it now, so please bear with us. If you think your repo would fit under the same organization account, this can be discussed.
+Actually our organization account started with the name "xkcd", but we quickly realised that would be too pretentious so it was changed to the current name (see also [[questions and answers#How_did_this_start?|How did this start?]], directly above). It may still seem a bit pretentious to suggest that we are ''the'' xkcd community, but we know we aren't the only one and it's complicated to change it now, so please bear with us. If you think your repo would fit under the same organization account, this can be discussed.
 
 = Who's boss? =
 
