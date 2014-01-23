@@ -3,7 +3,7 @@ Welcome to the Red Spider Project wiki.
 ''You can help expanding the wiki. See [[Editing this wiki]].''
 
 ; Red Spider Project, The:
-: Cocktail of amusing, interesting or touching computer programs contributed by [http://xkcd.com xkcd] enthousiasts; most of them small, most of them command-line-oriented, preferably platform-neutral. Open to ideas, programming languages and people. Emphasis on enjoying the process and sharing the fun.
+: Cocktail of amusing, interesting or touching computer programs contributed by [http://xkcd.com xkcd] enthousiasts; most of them small, most of them command-line-oriented, preferably platform-neutral. Open to ideas, programming languages and all people. Emphasis on enjoying the process and sharing the fun.
 
 Primers:
 
