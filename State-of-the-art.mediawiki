@@ -148,7 +148,8 @@ Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issu
 == raptors ==
 
 A humorous text game where you are challenged to survive the raptor apocalypse.<br />
-Branch: [https://github.com/WesleyAC/the-red-spider-project/tree/raptorgame WesleyAC/raptorgame].<br />
+It's backed by a wiki, so that anyone can contribute to the story.<br />
+Branch: [https://github.com/WesleyAC/the-red-spider-project/tree/raptors WesleyAC/raptors].<br />
 Issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/70 #70].
 
 == geohash ==
