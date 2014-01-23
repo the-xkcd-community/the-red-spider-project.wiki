@@ -82,6 +82,10 @@ This program returns a random number that was determined with a fair dice roll, 
 
 An insurance savings calculator directly inspired by [http://xkcd.com/42]. Run <code>rshelp Geico</code> for an explanation or just run the program to see what it does.
 
+== randomtext ==
+
+A [https://en.wikipedia.org/wiki/Markov_chain Markov chain] random text generator. It takes a text file and a number, and takes as many words from the file (randomly) as the number specifies. Those words joined into sentences in a clever way (this is the Markov chain part), and the end result looks surprisingly natural! For an example try `randomtext work/xkcd-fetch/comic-data.txt 128`.
+
 
 = Libraries =
 
@@ -110,12 +114,6 @@ Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/iss
 Also an adventure game, but browsing the web instead. <br />
 Branch: [https://github.com/zed0/the-red-spider-project/tree/advbrowser zed0/advbrowser]. <br />
 Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/36 #36].
-
-== randomtext ==
-
-A [https://en.wikipedia.org/wiki/Markov_chain Markov chain] random text generator. <br />
-Branch: [https://github.com/ovvy/the-red-spider-project/tree/rtext ovvy/rtext]. <br />
-Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/49 #49].
 
 == randomascii ==
 
@@ -149,8 +147,19 @@ Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issu
 
 == raptors ==
 
-A humorous text game where you are challenged to survive the raptor apocalypse. Development only just started out.<br />
-Branch: [https://github.com/WesleyAC/the-red-spider-project/tree/raptorgame WesleyAC/raptorgame].
+A humorous text game where you are challenged to survive the raptor apocalypse.<br />
+Branch: [https://github.com/WesleyAC/the-red-spider-project/tree/raptorgame WesleyAC/raptorgame].<br />
+Issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/70 #70].
+
+== geohash ==
+
+Currently you still have to read the code to find out what it does, but it will undoubtedly help people who like to [http://wiki.xkcd.com/geohashing/Main_Page geohash].<br />
+Branch: [https://github.com/sleepingdrone/the-red-spider-project/tree/geohash sleepingdrone/geohash].
+
+== asciivideo ==
+
+As the name suggests, this command plays videos to your terminal using ASCII grayscale!<br />
+Branch: [https://github.com/WesleyAC/the-red-spider-project/tree/asciivideo WesleyAC/asciivideo].
 
 
 = Plans and ideas =
