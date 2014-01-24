@@ -2,9 +2,9 @@ This page outlines the state of the Red Spider Project at the time of the last u
 
 = Community and infrastructure =
 
-Since the start of the project, about 17 people have contributed in one way or another. More than twice that many people have expressed interest, for example by [https://github.com/the-xkcd-community/the-red-spider-project/network/members forking] the project or by posting to our [http://dft.ba/-rst forum thread]. During busy periods, like now, five or more people may be actively contributing at the same time.
+Since the start of the project, about 18 people have contributed in one way or another. At least twice that many people have expressed interest, for example by [https://github.com/the-xkcd-community/the-red-spider-project/network/members forking] the project or by posting to our [http://dft.ba/-rst forum thread]. During busy periods, like now, five or more people may be actively contributing at the same time.
 
-Apart from code, project members have created and maintained documentation (including this wiki), artwork, i.e. our logo and thee candidates for an ASCII art mascot, and the IRC channel. The forum thread is also still available as a communication channel.
+Apart from code, project members have created and maintained documentation (including this wiki), artwork, i.e. our logo and three candidates for an ASCII art mascot, and the IRC channel. The forum thread is also still available as a communication channel.
 
 Our infrastructure partly consists of GitHub and partly of our own code. GitHub provides the source code management, the issue tracker and the wiki. Our own programs (in particular setup.py, rsshell and rshelp) take care of configuration, installation, online documentation and of course the Red Spider enviroment itself.
 
@@ -37,8 +37,7 @@ rsshell itself can always be run regardless of your working directory, thanks to
 Without arguments, this command gives you a list of available commands. This list is also shown when you start rsshell. With an argument it will look for corresponding documentation, first in /doc (see [[Project directory overview]]) and then in an internal list of commands that can print their own documentation. So you can do the following:
 
 <pre>rshelp rshelp      # explains rshelp, taken from /doc
-rshelp xkcd-fetch  # explains xkcd-fetch, produced by running xkcd-fetch -h
-rshelp json-parse  # tells you that there is no documentation available</pre>
+rshelp xkcd-fetch  # explains xkcd-fetch, produced by running xkcd-fetch -h</pre>
 
 You can document anything you want by placing a file about it in /doc, not just commands. So for example if you place a file named <code>beer.txt</code> in /doc, <code>rshelp beer</code> will reproduce what you've written about beer.
 
@@ -84,7 +83,7 @@ An insurance savings calculator directly inspired by [http://xkcd.com/42]. Run <
 
 == randomtext ==
 
-A [https://en.wikipedia.org/wiki/Markov_chain Markov chain] random text generator. It takes a text file and a number, and takes as many words from the file (randomly) as the number specifies. Those words joined into sentences in a clever way (this is the Markov chain part), and the end result looks surprisingly natural! For an example try `randomtext work/xkcd-fetch/comic-data.txt 128`.
+A [https://en.wikipedia.org/wiki/Markov_chain Markov chain] random text generator. It takes a text file and a number, and takes as many words from the file (randomly) as the number specifies. Those words are joined into sentences in a clever way (this is the Markov chain part), and the end result looks surprisingly natural! For an example try <code>randomtext work/xkcd-fetch/comic-data.txt 128</code>.
 
 
 = Libraries =
