@@ -1,46 +1,68 @@
 = Prerequisites =
 
-You need to have a very basic understanding of your [https://en.wikipedia.org/wiki/Terminal_emulator terminal emulator] (command prompt in Windows). If you don't have that yet, it is recommended that you look for a quick tutorial on the internet before proceeding. Most essential is that you know how to navigate around your filesystem.
+It is helpful if you have a very basic understanding of your [https://en.wikipedia.org/wiki/Terminal_emulator terminal emulator] (''command prompt'' in Windows). If you don't have that yet, you may want to look for a quick tutorial on the internet before proceeding. Most essential is that you know how to start the terminal and how to use the command <code>cd</code>.
 
-In addition to some basic terminal skills, you need to have [http://python.org/download/ Python 2.7] installed. Check [https://github.com/the-xkcd-community/the-red-spider-project/blob/master/Dependencies.md Dependencies.md] for other dependencies.
+In addition to some basic terminal skills, you need to have [http://python.org/download/ Python 2.7] installed. Check [https://github.com/the-xkcd-community/the-red-spider-project/blob/master/Dependencies.md Dependencies.md] for other (optional) dependencies.
 
-= Obtaining a copy of the project =
+= Obtain a copy of the project =
 
 There are two ways of obtaining the project. The first is recommended, but it requires you to install [http://git-scm.com/ Git]. The second option only requires a zip archive extracting program, but it doesn't allow you to [[Getting involved|contribute]] to the repository.
 
 == Option 1: fork and clone the repository ==
 
-If you haven't done so before, [http://gitimmersion.com/index.html install and learn to use Git]. If you're not planning to contribute yet you don't need to take the tutorials, otherwise just take them until you feel ready to begin. After that you can just [https://help.github.com/articles/fork-a-repo fork and clone]. It is recommended that you clone the repository somewhere in your home directory so you don't need to mess with permissions.
+If you haven't done so before, [https://help.github.com/articles/set-up-git install Git]. (Windows users: you may want to consider [http://msysgit.github.io MSysGit] instead. Mac users: you already have Git if you installed Xcode. Linux users: you can almost certainly obtain Git through your package manager.) You also need to [https://github.com create a GitHub account].
+
+Once you have Git and a Github account you can just ''fork and clone'' the repository (explained in detail right below). It is recommended that you clone the repository somewhere in your home folder so you don't need to mess with permissions. For now we'll assume you're going to install the project in <code>RedSpider</code>, a direct subfolder of your home directory (which is where you start when you open a new terminal window).
+
+# Go to https://github.com/the-xkcd-community/the-red-spider-project and click on the "Fork" button in the topright corner of the page.
+# Open a terminal window.
+# Run the following commands:
+
+ git clone https://github.com/<yourname>/the-red-spider-project.git RedSpider
+ cd RedSpider
+ git remote add upstream git://github.com/the-xkcd-community/the-red-spider-project.git
+
+(You can also clone your own fork using SSH. See [https://help.github.com/articles/set-up-git this tutorial] and [https://help.github.com/articles/generating-ssh-keys this one] for an explanation.)
+
+Now you're all set! Take a few tutorials at [http://gitimmersion.com/index.html GitImmersion] if you want to understand Git better. See the [https://help.github.com/articles/fork-a-repo GitHub tutorial] if you want to know more about forking.
 
 == Option 2: download and extract the zip archive ==
 
 [https://github.com/the-xkcd-community/the-red-spider-project/archive/master.zip Direct download]. Extract it somewhere in your home directory. If you don't have a zip extractor yet, [http://www.7-zip.org/ 7zip] is a good choice for Windows.
 
-= Running the installer =
+= Run the installer =
 
-<code>cd</code> into the root directory of your copy of the Red Spider Project and run
+<code>cd</code> into the folder where you cloned or extracted the Red Spider Project (this is called the ''project root directory'' or [[RED_SPIDER_ROOT]]) and run <code>./setup.py</code> (the <code>./</code> is optional on Windows). The installation program will explain itself. Literally!
 
- ./setup.py
+'''NOTE''': If you run <code>setup.py</code> for the first time in a directory, the effect will not be immediately visible. To "update" your terminal, run
 
-(the <code>./</code> is optional on Windows). The installation program will explain itself. Literally!
+ for /f "tokens=3* skip=2" %i in ('reg query "HKCU\Environment" /v RED_SPIDER_ROOT') do (set RED_SPIDER_ROOT=%i)
 
-'''NOTE''': After running the installer you might or might not be able to run [[rsshell]] yet; if not, try whether it works in a new terminal window, or log off from your computer and log back in.
+on Windows or
 
-= Trying out the software =
+ source ~/.profile
 
-When using the Red Spider Project software you always start by running <code>rsshell</code>. It's like your portal to the Red Spider world. Once you're in that world you can run the other commands that were installed (at present there are only seven such commands but [[State of the art|more is on the way]]). For example you could try this:
+on Mac or Linux.
+
+= Try out the software =
+
+When using the Red Spider Project software you always start by running <code>rsshell</code>. It's like your portal to the Red Spider world. Once you're in that world you can run the other commands that were installed. For example you could try this:
 
  xkcd-fetch -r
 
-It spits out the metadata of a random xkcd comic to you, possibly after downloading it first. You might be more interested in the image; it's saved in <code>$RED_SPIDER_ROOT/work/xkcd-fetch</code> (Windows: <code>%RED_SPIDER_ROOT%\work\xkcd-fetch</code>).
+It spits out the metadata of a random xkcd comic to you, possibly after downloading it first. You might be more interested in the image; it's saved in <code>$RED_SPIDER_ROOT/work/xkcd-fetch</code> (Windows: <code>%RED_SPIDER_ROOT%\work\xkcd-fetch</code>). Try this fancy command to have the image of a random comic thrown at you:
 
-You can see what commands are available by listing the contents of <code>$RED_SPIDER_ROOT/bin</code>. xkcd-fetch and xkcd-search provide a quick help if you run them with the <code>-h</code> option.
+ summon $RED_SPIDER_ROOT/work/xkcd-fetch/`xkcd-fetch -r | json-parse image_name`
+
+(the Windows version has <code>%</code> and <code>\</code> just like in the previous comment).
+
+You can see what commands are available at any time by running <code>rshelp</code>. This command can also explain a topic, including itself, if you run <code>rshelp <topic></code>.
 
 To go back to the normal world (i.e. stop rsshell), run <code>exit</code>.
 
 = Get help and let us know what you think =
 
-If can't get things to work, ask for help on the [http://dft.ba/-rst xkcd forums thread] or on our IRC channel: #redspider at irc.foonetic.net. Those are also the places for giving general feedback. If you come across a bug while using the software or if you have a feature request, please use the [http://dft.ba/-rsis issue tracker].
+If you can't get things to work, ask for help on the [http://dft.ba/-rst xkcd forums thread] or on our IRC channel: [irc://irc.foonetic.net/#redspider #redspider at irc.foonetic.net]. Those are also the places for giving general feedback. If you come across a bug while using the software or if you have a feature request, please use the [http://dft.ba/-rsis issue tracker].
 
 = See also =
 
