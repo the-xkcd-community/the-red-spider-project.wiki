@@ -5,7 +5,7 @@ Users should always run Red Spider commands from within [[rsshell]] to ensure th
 Hackers can get the value of <code>RED_SPIDER_ROOT</code> from within their code. (Almost) all programming language standard libraries have a function for accessing environment variables. Usually it's called <code>getenv</code> after the procedure in the C library. For example, the following Python code obtains the path to the root directory and saves it in the variable <code>rsroot</code>:
 <pre>import os
 rsroot = os.getenv('RED_SPIDER_ROOT')</pre>
-if <code>RED_SPIDER_ROOT</code> turns out to be the empty string, your program may tell the user to run [[setup.py]] and [[rsshell]] and abort.
+if <code>RED_SPIDER_ROOT</code> turns out to be the empty string, your program may tell the user to run setup.py and rsshell and abort.
 
 The current value of <code>RED_SPIDER_ROOT</code> can also be inspected from the command line. On Windows:
 <pre>echo %RED_SPIDER_ROOT%</pre>
