@@ -15,9 +15,9 @@ Simply by keeping the subject alive and sharing your enthousiasm, you can help t
 
 While using the software you may think of ways to make things better. Please let us know by filing an issue at the [http://dft.ba/-rsis issue tracker]. Always be as specific, as detailed and as complete as you can. See also [[Issues and milestones]].
 
-= React to issues =
+= Test-drive somebody else's work =
 
-Depending on the issue you might be able to help, for example by answering a question, by fixing a bug or by testing something as requested. See also [[Issues and milestones]].
+When you visit the [http://dft.ba/-rsis issue tracker], there's a colourful list of ''tags'' in the left margin. If you click the green one that belongs to your platform ('''test-linux''', '''test-osx''' or '''test-windows'''), you get a list of all issues where '''you''' can help out by testing something. Just read the issue thread to find out what has already been tested and what still needs to be checked. See also [[Issues and milestones]].
 
 = Pick an idea from the list =
 
