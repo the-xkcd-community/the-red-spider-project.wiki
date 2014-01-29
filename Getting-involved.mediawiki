@@ -9,7 +9,7 @@ Each of the sections below describes a way to get involved. The list isn't neces
 Simply by keeping the subject alive and sharing your enthousiasm, you can help to give the project additional momentum. There are two ways to be visibly present (apart from pushing something to the repository):
 
 # Subscribe to http://forums.xkcd.com and join [http://dft.ba/-rst our thread].
-# Join #redspider at irc.foonetic.net. Preferably log into the channel whenever your computer is on.
+# Join [irc://irc.foonetic.net/#redspider #redspider at irc.foonetic.net]. Preferably log into the channel whenever your computer is on.
 
 = Report bugs or request features =
 
@@ -17,7 +17,7 @@ While using the software you may think of ways to make things better. Please let
 
 = Test-drive somebody else's work =
 
-When you visit the [http://dft.ba/-rsis issue tracker], there's a colourful list of ''tags'' in the left margin. If you click the green one that belongs to your platform ('''test-linux''', '''test-osx''' or '''test-windows'''), you get a list of all issues where '''you''' can help out by testing something. Just read the issue thread to find out what has already been tested and what still needs to be checked. See also [[Issues and milestones]].
+When you visit the [http://dft.ba/-rsis issue tracker], there's a colourful list of ''tags'' in the left margin. If you click the green one that belongs to your platform ('''test-linux''', '''test-osx''' or '''test-windows'''), you get a list of all issues where '''you''' can help out by testing something. Just read the issue thread to find out what has already been tested and what still needs to be checked. See also [[Issues and milestones]] and [[Testing]].
 
 = Pick an idea from the list =
 
