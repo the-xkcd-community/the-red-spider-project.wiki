@@ -19,6 +19,7 @@
 * A six-legged ASCII spider for printing on the terminal (see [http://forums.xkcd.com/viewtopic.php?p=3285874#p3285874 here] and onwards).
 * A [https://code.google.com/p/gource/ Gource] visualisation of our repository activity.
 * A chatbot for our IRC channel.
+* A program that takes a random song off of Soundcloud and mixes it with two youtube videos randomly mixed together with pre programmed effects for the music video. (Credit: Stu Pickles from the xkcd forums.)
 
 = See also =
 
