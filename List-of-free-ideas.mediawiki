@@ -20,6 +20,7 @@
 * A [https://code.google.com/p/gource/ Gource] visualisation of our repository activity.
 * A chatbot for our IRC channel.
 * A program that takes a random song off of Soundcloud and mixes it with two youtube videos randomly mixed together with pre programmed effects for the music video. (Credit: Stu Pickles from the xkcd forums.)
+** It would be extremely neat to sync the cuts between each video to the beat of the song.
 
 = See also =
 
