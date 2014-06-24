@@ -1,3 +1,21 @@
+= Why would I want to download this software? =
+
+There are many possible reasons. Perhaps you like [http://xkcd.com xkcd], programming jokes and/or nerdy games. Perhaps you want to use some of the functionality that we offer, for example to keep your own local database of xkcd comics that you can search for keywords (see <code>rshelp xkcd-fetch</code>, <code>rshelp xkcd-search</code> and <code>rshelp json-parse</code>). Or perhaps you are just curious what a bunch of nerds with short attention spans are capable of producing. ;-)
+
+= What does the Red Spider Project have to offer? =
+
+Among other things, a fortune command that emits funny quotes from the xkcd irc channel, a Gödel numbering program, a lines-of-code counting game that keeps track of your programming "level", a Markov chain random text generator and our famous xkcd comic database management system. Perhaps also amusement, fun or friendship.
+
+For a more complete overview, see [[State of the art]] or run <code>rshelp</code>.
+
+= The project is sometimes described as a "small operating system". Should I be afraid? =
+
+No, not at all! We just compare it to an operating system because it is a self-contained environment with programs, libraries and documentation. It does not take control of your computer or anything, in fact nothing is installed at system level. You can also easily get rid of it if you want, because everything is bundled together in a single folder.
+
+= Why would I want to join? =
+
+If you like [http://xkcd.com xkcd], and you like hacking on small, semi-serious programming projects that you might or might not finish, and you like to have peers to exchange ideas and/or code with, then the Red Spider Project might be for you.
+
 = Can I join? =
 
 Yes, please join us! We need you!
