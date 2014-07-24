@@ -1,4 +1,4 @@
-This page outlines the state of the Red Spider Project at the time of the last update (see bottom of page). Check out the [http://dft.ba/-rsnw network graph] for a complete visual summary of all recent commits and the [http://dft.ba/-rsis issue list] for a complete overview of all unresolved issues.
+This page outlines the state of the Red Spider Project at the time of the last update (see above). Check out the [http://dft.ba/-rsnw network graph] for a complete visual summary of all recent commits and the [http://dft.ba/-rsis issue list] for a complete overview of all unresolved issues.
 
 = Community and infrastructure =
 
@@ -85,6 +85,14 @@ An insurance savings calculator directly inspired by [http://xkcd.com/42]. Run <
 
 A [https://en.wikipedia.org/wiki/Markov_chain Markov chain] random text generator. It takes a text file and a number, and takes as many words from the file (randomly) as the number specifies. Those words are joined into sentences in a clever way (this is the Markov chain part), and the end result looks surprisingly natural! For an example try <code>randomtext work/xkcd-fetch/comic-data.txt 128</code>.
 
+== phpBBthreadfetch ==
+
+This program can scrape the contents of any thread at any phpBB forum you want. The resulting output contains the post number, author, date and body of all posts in the thread. Great if you want to analyze a forum game at the [http://forums.xkcd.com xkcd forums]!
+
+== myentity ==
+
+Replaces HTML entity codes (you know, those famous codes such as <code>&amp;</code>) in a text by their normal ASCII counterparts (<code>&</code> in this case).
+
 
 = Libraries =
 
@@ -97,6 +105,10 @@ This library lets you import all comic database management functionality from th
 == level_up (Python 2, 3) ==
 
 You can use this library to build a game on top of the level_up RPG (or to cheat). Read <code>src/level_up.py</code> for fairly well-written documentation.
+
+== myentity (Python 2) ==
+
+Use the entity-replacing capabilities of the program with the same name in your own program. Documented with <code>rshelp myentity</code>.
 
 
 = Work in progress =
@@ -132,9 +144,9 @@ Help request: [https://github.com/the-xkcd-community/the-red-spider-project/issu
 == spider-life ==
 
 The "Game of Spiders", a [https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life Conway's Game of Life] clone that offers two species (colors) instead of one and that lets you pick from several universe [https://en.wikipedia.org/wiki/Topology topologies]. See [http://forums.xkcd.com/viewtopic.php?p=3288479#p3288479 this post] and [http://forums.xkcd.com/viewtopic.php?p=3290434#p3290434 this post] for more information. <br />
-It currently only works under Windows. <br />
 Branch: [https://github.com/xen-0/the-red-spider-project/tree/game-of-spiders xen-0/game-of-spiders]. <br />
-Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/24 #24].
+Related issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/24 #24].<br />
+Pull request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/77 #77].
 
 == git-creto ==
 
@@ -159,16 +171,21 @@ Branch: [https://github.com/sleepingdrone/the-red-spider-project/tree/geohash sl
 == asciivideo ==
 
 As the name suggests, this command plays videos to your terminal using ASCII grayscale!<br />
-Branch: [https://github.com/WesleyAC/the-red-spider-project/tree/asciivideo WesleyAC/asciivideo].
+Branch: [https://github.com/WesleyAC/the-red-spider-project/tree/asciivideo WesleyAC/asciivideo].<br />
+Pull request: [https://github.com/the-xkcd-community/the-red-spider-project/issues/76 #76].
+
+== rsp-tutorial ==
+
+A welcome tutorial for new users and hackers, which should ultimately guide you through most of the possibilities of the project. Right now it's little more than a menu.<br />
+Branch: [https://github.com/mrhmouse/the-red-spider-project/tree/rsp-tutorial mrhmouse/rsp-tutorial].
 
 
 = Plans and ideas =
 
 Several participants have expressed intentions to work on various aspects of the project. The list below is not meant to be exhaustive.
 
-* Develop a proper build system based on [https://en.wikipedia.org/wiki/CMake CMake], in order to use it as a backend for [[setup.py]]. See issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/33 #33] and the associated milestone.
-* Make setup.py create configuration files for use with [[rsshell]]. This should add a lot of flexibility and open up new possibilities. See issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/31 #31].
-* Create an RPG-style variant of rsshell that communicates with existing games such as advshell and level_up. (FireRogue, still orienting)
+* Develop a proper build system based on [https://en.wikipedia.org/wiki/CMake CMake], in order to use it as a backend for [[setup.py]]. See issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/33 #33] and the associated milestone, as well as issue [https://github.com/the-xkcd-community/the-red-spider-project/issues/24 #24].
+* Improve the way [[setup.py]] works. [https://github.com/sleepingdrone sleepingdrone] has submitted a patch that improves yes/no dialogs, which has already been merged ([https://github.com/the-xkcd-community/the-red-spider-project/issues/68 #68]), while [https://github.com/WesleyAC WesleyAC] ([https://github.com/the-xkcd-community/the-red-spider-project/issues/71 #71]) and [https://github.com/firerogue firerogue] ([https://github.com/firerogue/the-red-spider-project/commit/eaa8fb3f774852b2ae1963937941767f1578532a eaa8fb3f77]) are still working on general improvements.
 
 
 = See also =
