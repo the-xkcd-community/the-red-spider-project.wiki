@@ -93,6 +93,10 @@ This program can scrape the contents of any thread at any phpBB forum you want. 
 
 Replaces HTML entity codes (you know, those famous codes such as <code>&amp;</code>) in a text by their normal ASCII counterparts (<code>&</code> in this case).
 
+== geohash ==
+
+Generates a [http://wiki.xkcd.com/geohashing/Main_Page geohash] based on the Munroe Algorithm.
+
 
 = Libraries =
 
@@ -162,11 +166,6 @@ A humorous text game where you are challenged to survive the raptor apocalypse.<
 It's backed by a wiki, so that anyone can contribute to the story. See [https://github.com/WesleyAC/the-red-spider-project/wiki/How-to-make-a-raptor-room here].<br />
 Branch: [https://github.com/WesleyAC/the-red-spider-project/tree/raptors WesleyAC/raptors].<br />
 Issue: [https://github.com/the-xkcd-community/the-red-spider-project/issues/70 #70].
-
-== geohash ==
-
-Currently you still have to read the code to find out what it does, but it will undoubtedly help people who like to [http://wiki.xkcd.com/geohashing/Main_Page geohash].<br />
-Branch: [https://github.com/sleepingdrone/the-red-spider-project/tree/geohash sleepingdrone/geohash].
 
 == asciivideo ==
 
